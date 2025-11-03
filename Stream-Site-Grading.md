@@ -109,20 +109,6 @@
 1. Site has links to external watch party sites. 🟡
 
 ***
-## SpenFlix
-### Score: 19/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
-1. Sites UI is nice, feels very modern. ✔️
-1. Site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting, but AI recs are hardcoded api, site could use a bit more in terms of discovery. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (first player). ✔️
-1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
-
-***
 ## FlickyStream
 ### Score: 19/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -163,6 +149,20 @@
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (vidfast). ✔️
 1. Site does not have watch parties. ❌
+
+***
+## SpenFlix
+### Score: 18/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
+1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
+1. Sites UI is nice, feels very modern. ✔️
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting, but AI recs are hardcoded api, site could use a bit more in terms of discovery. 🟡
+1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player (first player). ✔️
+1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
 
 ***
 ## Aether
