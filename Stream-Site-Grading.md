@@ -92,7 +92,7 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (first player). ✔️
-1. Has built in watch parties (pstream), streams are synced, controllable by both watchers. ✔️
+1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
 
 ***
 ## Flixer / Hexa
