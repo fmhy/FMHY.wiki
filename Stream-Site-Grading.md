@@ -145,7 +145,7 @@
 1. Sites UI is mostly a fork of p-stream, with some of their own adjustments. ❌
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has random button + recommendations based on what you watch. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site uses custom version of movie-web player (toggable in settings). ✔️
 1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
