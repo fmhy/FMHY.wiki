@@ -967,7 +967,7 @@
 1. Site does not have watch parties. ❌
 
 ***
-## 24Drama
+## WatchFlix
 ### Score: 10/20
 1. Has movies, TV, anime, and subtitles, but no 1080p, or adjustable quality. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
