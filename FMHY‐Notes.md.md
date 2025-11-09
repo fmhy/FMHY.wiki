@@ -500,9 +500,7 @@ Its not recommended to use these unless you know what you're doing. Always resea
 
 #### Better Reasoning
 
-To get better reasoning, try the following prompt on smart mode:
-
-`think deeper`
+For better reasoning, switch mode to "think deeper"
 
 ***
 
