@@ -64,7 +64,11 @@ The users in blue. VIPs are either members who were rewarded with VIP status for
 
 ***
 
+#### Sora
 
+Bypass the need for a invite code by installing Sora Mobile, and logging into OpenAI.
+
+***
 
 #### Alt Warp Clients
 
