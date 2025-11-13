@@ -453,13 +453,6 @@ Its not recommended to use these unless you know what you're doing. Always resea
 
 ***
 
-#### Zoom Page Addons
-
-* https://addons.mozilla.org/en-US/firefox/addon/zoom-page-we/
-* https://chrome.google.com/webstore/detail/zoom-page-we/bcdjhkphgmiapajkphennjfgoehpodpk
-
-***
-
 #### ScrollAnywhere Addons
 
 * https://addons.mozilla.org/en-US/firefox/addon/scroll_anywhere/
