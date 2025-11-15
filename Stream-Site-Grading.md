@@ -109,6 +109,20 @@
 1. Site has links to external watch party sites. 🟡
 
 ***
+## Aether
+### Score: 19/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next across all servers. ✔️
+1. Sites UI is a fork of p-stream, with lots of their own adjustments to make it more their own. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has random button + recommendations based on what you watch. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site uses custom version of movie-web player. 🟡
+1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
+
+***
 ## FlickyStream
 ### Score: 19/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -135,20 +149,6 @@
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 1. Has watch parties, but its just screen sharing plugin that doesn't work well. 🟡
-
-***
-## Aether
-### Score: 18/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. Sites UI is a fork of p-stream, with some of their own adjustments. 🟡
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has random button + recommendations based on what you watch. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site uses custom version of movie-web player. 🟡
-1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
 
 ***
 ## Cinegram
