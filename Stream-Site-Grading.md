@@ -95,20 +95,6 @@
 1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
 
 ***
-## Rive
-### Score: 19/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed). ✔️
-1. Very unique UI, lots of user-settings, one of the best. ✔️
-1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
-1. It has a recommendations, collections, and an AI. ✔️
-1. Disabling ads in settings, or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does use artplayer, but its a totally unique fork of the project they maintain themselves. ✔️
-1. Site has links to external watch party sites. 🟡
-
-***
 ## Aether
 ### Score: 19/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -135,6 +121,20 @@
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (second player). ✔️
 1. Has watch parties, but its just screen sharing plugin that doesn't work well. 🟡
+
+***
+## Rive
+### Score: 18/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed) sources if they fail. ✔️
+1. Site does have episode auto-next across all servers (non-embed). ✔️
+1. Very unique UI, lots of user-settings, one of the best. ✔️
+1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
+1. It has a recommendations, collections, and an AI. ✔️
+1. Disabling ads in settings, or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does use custom version of artplayer. 🟡
+1. Site has links to external watch party sites. 🟡
 
 ***
 ## 1Shows
@@ -490,7 +490,7 @@
 
 ***
 ## Cinevibe
-### Score: 17/20
+### Score: 16/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does not have episode auto-next. ❌
@@ -499,7 +499,7 @@
 1. Has mood based sorting, decades, collections, AI rec system, and good sorting. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Uses highly customized version of vidstack player. ✔️
+1. Uses highly customized version of vidstack player. 🟡
 1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
 
 ***
