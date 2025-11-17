@@ -693,7 +693,7 @@
 1. Sites UI is good, feels unique and modern. ✔️
 1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
 1. Site does not work well on mobile, UI gets cut off. ✔️
 1. Site does not have a custom player. ❌
 1. Site does not have watch parties. ❌
