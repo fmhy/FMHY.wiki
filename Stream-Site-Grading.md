@@ -447,7 +447,7 @@
 1. Has built in watch parties, streams are synced, controllable by both watchers. ✔️
 
 ***
-## VLOP
+## Poprink
 ### Score: 17/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
