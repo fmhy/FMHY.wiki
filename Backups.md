@@ -9,6 +9,7 @@
 
 **Backup Sites** (Unofficial)
 
+* [fmhy.bid](https://fmhy.bid/)
 * [a-fmhy](https://a-fmhy.pages.dev/) / [GitHub](https://github.com/LandWarderer2772/A-FMHY) (amoled theme)
 * [fmhy.xyz](https://fmhy.xyz/) (safe for work)
 * [fmhy.vercel.app](https://fmhy.vercel.app/)
