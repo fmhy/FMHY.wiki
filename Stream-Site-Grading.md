@@ -1217,17 +1217,3 @@
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 1. Site does not have watch parties. ❌
-
-***
-## Zoechip
-### Score: 2/20
-1. Has movies and TV, but no anime, 1080p, adjustable quality, or subtitles. ❌
-1. Has 5 sources but does not auto-switch when one fails. ❌
-1. Site does not have episode auto-next. ❌
-1. UI feels dated, has lots of room for improvement. ❌
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-1. Site does not have watch parties. ❌
