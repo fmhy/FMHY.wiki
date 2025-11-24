@@ -221,6 +221,20 @@
 1. Site does not have watch parties. ❌
 
 ***
+## Cinetaro
+### Score: 10/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does not have episode auto-next. ❌
+1. Sites UI is fine but has room for improvement. 🟡
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+1. Site does not have watch parties. ❌
+
+***
 ## Smashystream
 ### Score: 9/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -246,20 +260,6 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Uses a custom version of JW player. 🟡
-1. Site does not have watch parties. ❌
-
-***
-## Cinetaro
-### Score: 9/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. 3+ sources but does not auto-switch if ones fails. ❌
-1. Site does not have episode auto-next. ❌
-1. Sites UI is fine but has room for improvement. 🟡
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
 1. Site does not have watch parties. ❌
 
 ***
@@ -615,6 +615,20 @@
 1. Site has links to external watch party sites. 🟡
 
 ***
+## AuroraScreen
+### Score: 14/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is good, feels unique and modern. ✔️
+1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
+1. Has good sorting, collections, search and mood picker. ✔️
+1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
+1. Site does not work well on mobile. ✔️
+1. Site does not have a custom player. ❌
+1. Site does not have watch parties. ❌
+
+***
 ## Redflix
 ### Score: 14/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -639,20 +653,6 @@
 1. Site has good sorting + collections, but could use a bit more in terms of discovery options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-1. Site does not have watch parties. ❌
-
-***
-## AuroraScreen
-### Score: 13/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. 4 servers but does not auto-switch if ones fails. ❌
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feels unique and modern. ✔️
-1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
-1. Has good sorting, collections, search and mood picker. ✔️
-1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
-1. Site does not work well on mobile. ✔️
 1. Site does not have a custom player. ❌
 1. Site does not have watch parties. ❌
 
@@ -727,6 +727,20 @@
 1. Site does not have watch parties. ❌
 
 ***
+## Bingeflix
+### Score: 12/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does not have episode auto-next. ❌
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has decent sorting + huge list of franchise collections. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+1. Site does not have watch parties. ❌
+
+***
 ## LunaStream
 ### Score: 11/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -749,20 +763,6 @@
 1. UI is solid, feels clean and modern. ✔️
 1. The site has watch later + history, and export to sync them across devices, but no login to sync. 🟡
 1. Has collections / trending, but could use a bit more in terms of discovery. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-1. Site does not have watch parties. ❌
-
-***
-## Bingeflix
-### Score: 11/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Has 5 sources but does not auto-switch when one fails. ❌
-1. Site does not have episode auto-next. ❌
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has decent sorting + huge list of franchise collections. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
@@ -868,9 +868,9 @@
 
 ***
 ## 7XCinema
-### Score: 9/20
+### Score: 10/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Many sources but does not auto-switch if ones fails. ❌
+1. Some of its servers have auto-switch built in. 🟡
 1. Site does not have episode auto-next. ❌
 1. UI is solid, feels clean and modern. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
