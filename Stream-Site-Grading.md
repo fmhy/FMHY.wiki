@@ -643,6 +643,20 @@
 1. Site does not have watch parties. ❌
 
 ***
+## AuroraScreen
+### Score: 13/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. 4 servers but does not auto-switch if ones fails. ❌
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is good, feels unique and modern. ✔️
+1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
+1. Has good sorting, collections, search and mood picker. ✔️
+1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
+1. Site does not work well on mobile. ✔️
+1. Site does not have a custom player. ❌
+1. Site does not have watch parties. ❌
+
+***
 ## BoredFlix
 ### Score: 13/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -695,20 +709,6 @@
 1. Has a good sorting page with network collections / trending, but could use a bit more in terms of discovery. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-1. Site does not have watch parties. ❌
-
-***
-## AuroraScreen
-### Score: 12/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. 4 servers but does not auto-switch if ones fails. ❌
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feels unique and modern. ✔️
-1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
-1. Site does not work well on mobile, UI gets cut off. ✔️
 1. Site does not have a custom player. ❌
 1. Site does not have watch parties. ❌
 
