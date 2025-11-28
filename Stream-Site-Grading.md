@@ -140,7 +140,7 @@
 ## 1Shows
 ### Score: 18/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. All of its server have auto-next built in. ✔️
+1. Its non-embed server has auto-switch built in. ✔️
 1. Site does have episode auto-next across all servers. ✔️
 1. Sites UI is good, feels modern, has a lot of nice touches. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
