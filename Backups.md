@@ -13,7 +13,6 @@
 * [a-fmhy](https://a-fmhy.pages.dev/) / [GitHub](https://github.com/LandWarderer2772/A-FMHY) (amoled theme)
 * [fmhy.xyz](https://fmhy.xyz/) (safe for work)
 * [fmhy.vercel.app](https://fmhy.vercel.app/)
-* [fmhy-search](https://fmhy-search.streamlit.app/)
 
 These are trusted community ran instances that are out of our control. They currently match FMHY 1:1, but as we don't own them, they should only be used as backups when necessary.
 
