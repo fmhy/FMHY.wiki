@@ -657,6 +657,20 @@
 1. Site does not have watch parties. ❌
 
 ***
+## Flicker
+### Score: 12/20
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is going for a minimal vibe that works well. ✔️
+1. Site does not have watch lists, continue watching or history. ❌
+1. Has collections, good sorting and AI recommendations. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site works well and looks good on mobile. ✔️
+1. Uses a custom version of JW player. 🟡
+1. Site does not have watch parties. ❌
+
+***
 ## PopcornMovies
 ### Score: 12/20
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -737,20 +751,6 @@
 1. Site has decent sorting + huge list of franchise collections. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-1. Site does not have watch parties. ❌
-
-***
-## Flicker
-### Score: 11/20
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is going for a minimal vibe that works well. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Has collections, good sorting and AI recommendations. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
 1. Site does not have a custom player. ❌
 1. Site does not have watch parties. ❌
 
