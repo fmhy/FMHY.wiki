@@ -667,7 +667,7 @@
 1. Has collections, good sorting and AI recommendations. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well and looks good on mobile. ✔️
-1. Uses a custom version of JW player. 🟡
+1. Uses a custom player, similar to JW player. 🟡
 1. Site does not have watch parties. ❌
 
 ***
