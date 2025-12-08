@@ -155,11 +155,11 @@
 
 ***
 ## FilmCave
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, but no subtitles, or adjustable quality. 🟡
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. 6+ sources and does auto-switch through (non-embed, first player) sources if one fails. ✔️
 1. Site does have episode auto-next on (non-embed, first player). ✔️
-1. Sites UI is fine but has room for improvement. 🟡
+1. Sites UI is good, looks nice and feels modern. ✔️
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
