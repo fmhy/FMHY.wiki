@@ -899,19 +899,6 @@
 1. Uses custom version of vidstack player. 🟡
 
 ***
-## Qstream
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality (server 2), and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is good, feels clean and modern. ✔️
-1. Site has watch lists and continue watching, and they can be synced via code across devices. ✔️
-1. Site gives recommendations on each movies page, has rec tool, and recs based on what you watch. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## NEPU
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
