@@ -203,6 +203,12 @@ Use ['advanced'](https://wispydocs.pages.dev/revanced-obtainium/#advanced) to bu
 
 ***
 
+#### Google Song Identification
+
+Google and YouTube Music mobile apps have song identification button next to the search box. 
+
+***
+
 #### Google Translate Note
 
 Google translate can serve as a web proxy. Simply paste your URL into the translate field and then click on the result and view the page in the original language. This way you can navigate any web-page via google.com. Google is almost never blocked so this trick works on most occasions.
