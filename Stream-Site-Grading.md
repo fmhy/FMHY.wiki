@@ -419,14 +419,14 @@
 ## Cinezo
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles, also has Spanish / Italian dubs. ✔️
-1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
+1. Auto-switches through all its (non-embed, second player) sources if they fail. ✔️
 1. Site has auto-next on some servers. 🟡
 1. Sites UI is good, feels modern, smooth and unique. ✔️
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Site has mood based recs, recs based on what you watch, genre filters, franchise collections, platform collections, and similar movies on pages.  ✔️
 1. Disabling ads (bottom left of site) removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom movie-web player. 🟡
+1. Site does have a custom movie-web player (second). 🟡
 
 ***
 ## Bludclart
