@@ -442,6 +442,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## AuroraScreen
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is good, feels unique and modern. ✔️
+1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
+1. Has good sorting, collections, search and mood picker. ✔️
+1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
+1. Site does not work well on mobile. ✔️
+1. Site does have a custom version of vidfast player. 🟡
+
+***
 ## Poprink
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -583,19 +596,6 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well and looks good on mobile. ✔️
 1. Uses a custom player, similar to JW player. 🟡
-
-***
-## AuroraScreen
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feels unique and modern. ✔️
-1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
-1. Has good sorting, collections, search and mood picker. ✔️
-1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
-1. Site does not work well on mobile. ✔️
-1. Site does have a custom version of vidfast player. 🟡
 
 ***
 ## Redflix
