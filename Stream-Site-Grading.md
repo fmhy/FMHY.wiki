@@ -219,6 +219,19 @@
 1. Uses a custom version of JW player. 🟡
 
 ***
+## AZMovies / NOXX
+### Score: 9/18
+1. Has movies, TV (noxx), anime (noxx), 1080p, and subtitles, but no adjustable quality. 🟡
+1. They remove broken links, main players can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. UI is going for a minimal vibe that works well. ✔️
+1. Site does not have watch lists, continue watching or history. ❌
+1. Has good sorting and collections. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## StreamM4u
 ### Score: 8/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
@@ -1026,19 +1039,6 @@
 1. Site has some sorting options, but more content discoverability options would be nice. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well, but doesn't look too great on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
-## AZMovies
-### Score: 7/18
-1. Has movies, but no 1080p, TV, anime, subtitles, or adjustable quality. ❌
-1. Some of its servers have auto-switch built in. 🟡
-1. Has no shows so doesn't need auto-next. 🟡
-1. UI is alright but has room for improvements. 🟡
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
