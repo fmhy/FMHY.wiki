@@ -377,19 +377,6 @@
 1. Site does have a custom player (vidlink + works w/ primevid). ✔️
 
 ***
-## VidBox
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. Sites UI is good, looks very nice and feels modern. ✔️
-1. Site has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has good sorting options, franchise collections, and a AI recommendation bot. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (first player). ✔️
-
-***
 ## PrimeShows
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -583,6 +570,19 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well and looks good on mobile. ✔️
 1. Uses a custom player, similar to JW player. ✔️
+
+***
+## VidBox
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Soem of its servers have auto-switch. 🟡
+1. Some of its servers have episode auto-next. 🟡
+1. Sites UI is good, looks very nice and feels modern. ✔️
+1. Site has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has good sorting options, franchise collections, and a AI recommendation bot. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
 
 ***
 ## Cinezo
