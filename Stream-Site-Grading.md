@@ -7,7 +7,7 @@
 1. * Any discovery tools like recs based on watched content, collections, sorting, AI, mood based, etc?
 1. * Are new tab/window popups on the site non-existent, slightly irritating, or almost constant?
 1. * How is the sites mobile optimization? Does it look good and work well?
-1. * Does it have a unique custom player, a customized version of another player, or no custom player?
+1. * Does it have a custom player (built from ground up, or highly customized ver of another player) or no custom player?
 
 ✔️= 2 points
 🟡= 1 point
@@ -37,6 +37,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Rive
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed) sources if they fail. ✔️
+1. Site does have episode auto-next across all servers (non-embed). ✔️
+1. Very unique UI, lots of user-settings, one of the best. ✔️
+1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
+1. It has a recommendations, collections, and an AI. ✔️
+1. Disabling ads in settings, or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does use custom version of artplayer. ✔️
+
+***
 ## xPrime
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -48,6 +61,19 @@
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
+
+***
+## Aether
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next across all servers. ✔️
+1. Sites UI is a fork of p-stream, with lots of their own adjustments to make it more their own. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has random button + recommendations based on what you watch. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site uses custom version of movie-web player. ✔️
 
 ***
 ## VeloraTV
@@ -102,34 +128,8 @@
 1. Site does have a custom player (first player). ✔️
 
 ***
-## Aether
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. Sites UI is a fork of p-stream, with lots of their own adjustments to make it more their own. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has random button + recommendations based on what you watch. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site uses custom version of movie-web player. 🟡
-
-***
-## Rive
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed). ✔️
-1. Very unique UI, lots of user-settings, one of the best. ✔️
-1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
-1. It has a recommendations, collections, and an AI. ✔️
-1. Disabling ads in settings, or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does use custom version of artplayer. 🟡
-
-***
 ## 1Shows
-### Score: 16/18
+### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Its non-embed server has auto-switch built in. ✔️
 1. Site does have episode auto-next across all servers. ✔️
@@ -138,7 +138,7 @@
 1. Decent sorting options and has built in AI recommendation tool. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Uses custom version of vidstack player. 🟡
+1. Uses custom version of vidstack player. ✔️
 
 ***
 ## FilmCave
@@ -194,7 +194,7 @@
 
 ***
 ## Smashystream
-### Score: 9/18
+### Score: 10/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does not have episode auto-next. ❌
@@ -203,11 +203,11 @@
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site works well, but doesn't look too great on mobile. 🟡
-1. Uses custom version of vidstack player. 🟡
+1. Uses custom version of vidstack player. ✔️
 
 ***
 ## TVids
-### Score: 9/18
+### Score: 10/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does not have episode auto-next. ❌
@@ -216,7 +216,7 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
-1. Uses a custom version of JW player. 🟡
+1. Uses a custom version of JW player. ✔️
 
 ***
 ## AZMovies / NOXX
@@ -233,7 +233,7 @@
 
 ***
 ## StreamM4u
-### Score: 8/18
+### Score: 9/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does not have episode auto-next. ❌
@@ -242,7 +242,7 @@
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Uses a custom version of JW player. 🟡
+1. Uses a custom version of JW player. ✔️
 
 ***
 ## BFLIX
@@ -312,6 +312,19 @@
 ***
 # Stream Aggregators
 
+## P-Stream
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next across all servers. ✔️
+1. Very nice UI, search works well, lots of user settings. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has good sorting + random suggestions and editor picks. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site uses custom version of movie-web player. ✔️
+
+***
 ## Flixer / Hexa
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -377,19 +390,6 @@
 1. Site does have a custom player (first player). ✔️
 
 ***
-## P-Stream
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. Very nice UI, search works well, lots of user settings. ✔️
-1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has good sorting + random suggestions and editor picks. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site uses custom version of movie-web player. 🟡
-
-***
 ## PrimeShows
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -430,7 +430,7 @@
 
 ***
 ## LordFlix
-### Score: 16/18
+### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next across all servers. ✔️
@@ -439,11 +439,11 @@
 1. Has random button + recommendations based on what you watch. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site uses custom version of movie-web player. 🟡
+1. Site uses custom version of movie-web player. ✔️
 
 ***
 ## VoidFlix
-### Score: 16/18
+### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (custom third player) sources if they fail. ✔️
 1. Site have episode auto-next on (custom third player). ✔️
@@ -452,7 +452,7 @@
 1. Has decent sorting and AI recommendations. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Site uses a customized version of artplayer.js. 🟡
+1. Site uses a customized version of artplayer.js. ✔️
 
 ***
 ## Bludclart
@@ -469,7 +469,7 @@
 
 ***
 ## Poprink
-### Score: 15/18
+### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
@@ -478,11 +478,11 @@
 1. Site has decent sorting, random button, AI recommendations, and similar movies on each page. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom movie-web player. 🟡
+1. Site does have a custom movie-web player. ✔️
 
 ***
 ## HydraHD
-### Score: 15/18
+### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
 1. Enabling auto-next disables all servers missing it. ✔️
@@ -491,7 +491,46 @@
 1. Has good sorting options and keyword based search. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Customized version of artplayer.js. 🟡
+1. Customized version of artplayer.js. ✔️
+
+***
+## TMovie
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is solid, feels clean and modern. ✔️
+1. Site has watch lists and continue watching, and they can be synced via code across devices. ✔️
+1. Site has decent sorting and platform search page. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses custom version of vidstack player. ✔️
+
+***
+## 1PrimeShow
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
+1. Site does have episode auto-next on some servers. 🟡
+1. Site has nice UI and feels modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Has decent sorting options, but more discoverability options would be nice. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses custom version of vidstack player. ✔️
+
+***
+## Cinepeace
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. The site has good sorting methods + a AI bot that can give recommendations. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses custom version of vidstack player. ✔️
 
 ***
 ## Netplay
@@ -520,43 +559,30 @@
 1. Site does have a custom player. ✔️
 
 ***
-## TMovie
+## Cinevibe
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is solid, feels clean and modern. ✔️
-1. Site has watch lists and continue watching, and they can be synced via code across devices. ✔️
-1. Site has decent sorting and platform search page. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. UI is solid, feels clean, modern and feels unique. ✔️
+1. The site has continue watching + history, and you can login to sync them across devices. ✔️
+1. Has mood based sorting, decades, collections, AI rec system, and good sorting. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Uses custom version of vidstack player. 🟡
+1. Uses highly customized version of vidstack player. ✔️
 
 ***
-## 1PrimeShow
+## Flicker
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
-1. Site does have episode auto-next on some servers. 🟡
-1. Site has nice UI and feels modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Has decent sorting options, but more discoverability options would be nice. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Uses custom version of vidstack player. 🟡
-
-***
-## Cinepeace
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. The site has good sorting methods + a AI bot that can give recommendations. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Uses custom version of vidstack player. 🟡
+1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
+1. UI is going for a minimal vibe that works well. ✔️
+1. Site does not have watch lists, continue watching or history. ❌
+1. Has collections, good sorting and AI recommendations. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site works well and looks good on mobile. ✔️
+1. Uses a custom player, similar to JW player. ✔️
 
 ***
 ## Cinezo
@@ -596,32 +622,6 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
-
-***
-## Cinevibe
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is solid, feels clean, modern and feels unique. ✔️
-1. The site has continue watching + history, and you can login to sync them across devices. ✔️
-1. Has mood based sorting, decades, collections, AI rec system, and good sorting. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Uses highly customized version of vidstack player. 🟡
-
-***
-## Flicker
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
-1. UI is going for a minimal vibe that works well. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Has collections, good sorting and AI recommendations. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
-1. Uses a custom player, similar to JW player. 🟡
 
 ***
 ## Redflix
@@ -873,6 +873,19 @@
 ***
 # Single Server
 
+## EE3
+### Score: 15/18
+1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site has movies only so it doesn't need episode auto-next. 🟡
+1. Site has nice UI and feels modern . ✔️
+1. Site has watch lists, continue watching and history, and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses custom version of vidstack player. ✔️
+
+***
 ## yFlix
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -884,19 +897,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
-
-***
-## EE3
-### Score: 14/18
-1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site has movies only so it doesn't need episode auto-next. 🟡
-1. Site has nice UI and feels modern . ✔️
-1. Site has watch lists, continue watching and history, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Uses custom version of vidstack player. 🟡
 
 ***
 ## NEPU
@@ -1004,7 +1004,7 @@
 
 ***
 ## UniqueStream
-### Score: 8/18
+### Score: 9/18
 1. Has movies, TV, anime, but no 1080p, adjustable quality, or subtitles. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does not have episode auto-next. ❌
@@ -1013,7 +1013,7 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Site uses a highly customized version of artplayer.js. 🟡
+1. Site uses a highly customized version of artplayer.js. ✔️
 
 ***
 ## Levidia
