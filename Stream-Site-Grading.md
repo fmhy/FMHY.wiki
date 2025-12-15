@@ -141,6 +141,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## Cinevibe
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. UI is solid, feels clean, modern and feels unique. ✔️
+1. The site has continue watching + history, and you can login to sync them across devices. ✔️
+1. Has mood based sorting, decades, collections, AI rec system, and good sorting. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses highly customized version of vidstack player. ✔️
+
+***
 ## FilmCave
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -544,19 +557,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
-
-***
-## Cinevibe
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is solid, feels clean, modern and feels unique. ✔️
-1. The site has continue watching + history, and you can login to sync them across devices. ✔️
-1. Has mood based sorting, decades, collections, AI rec system, and good sorting. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Uses highly customized version of vidstack player. ✔️
 
 ***
 ## Flicker
