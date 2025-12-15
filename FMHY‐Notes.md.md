@@ -155,7 +155,7 @@ Note that many sites use this player, but Sport7 / USTVGo are their main sites.
 
 #### Android Spotify Note
 
-Keep in mind that Spotify patchers are not currently working for all users in all regions. Many modded apks are buggy as of now and may not work at all.
+Many modded apks are buggy as of now and may not work at all.
 
 ***
 
