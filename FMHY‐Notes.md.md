@@ -127,12 +127,6 @@ https://preview.tinyurl.com/5erwtst5
 
 ***
 
-#### 3XUI
-
-For censorship enforcing ISPs and countries, bind a domain and certificate to harden the panel to https. Do this by selecting 'SSL Certificate Management' or 'Cloudflare SSL Management' (options 18 and 19) within the terminal. If you open the panel whilst on http you risk being caught for bypassing and could get into legal trouble. Free domains can be gotten from DigitalPlat (false info for signup works). 
-
-***
-
 #### RGShows Autoplay
 
 If you're using Firefox and you want autoplay, hit the permissions on your url search bar and allow both audio + video.
