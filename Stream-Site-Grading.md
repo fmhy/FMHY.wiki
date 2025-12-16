@@ -455,6 +455,19 @@
 1. Site uses a customized version of artplayer.js. ✔️
 
 ***
+## Flicker
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
+1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
+1. UI is going for a minimal vibe that works well. ✔️
+1. Site does not have watch lists, continue watching or history. ❌
+1. Has collections, good sorting and AI recommendations. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Uses a custom player, similar to JW player. ✔️
+
+***
 ## Bludclart
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -557,19 +570,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
-
-***
-## Flicker
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
-1. UI is going for a minimal vibe that works well. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Has collections, good sorting and AI recommendations. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
-1. Uses a custom player, similar to JW player. ✔️
 
 ***
 ## VidBox
