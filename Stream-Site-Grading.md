@@ -502,7 +502,7 @@
 1. UI is going for a minimal vibe that works well. ✔️
 1. Site does not have watch lists, continue watching or history. ❌
 1. Has collections, good sorting and AI recommendations. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site gives option to switch to ad-free version. ✔️
 1. Site works well and looks good on mobile. ✔️
 1. Uses a custom player, similar to JW player. ✔️
 
