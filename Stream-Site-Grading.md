@@ -633,7 +633,7 @@
 1. Has no watch lists, continue watching or history. ❌
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks but player doesn't
+1. Site looks good, but player doesn't fit screen well on mobile. ❌
 1. Site does have a custom player. ✔️
 
 ***
