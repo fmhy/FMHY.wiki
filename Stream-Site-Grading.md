@@ -611,6 +611,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## Cinema Deck
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is very nice and modern feeling. ✔️
+1. The site has watch lists and you can login to sync them across devices. ✔️
+1. Site has good sorting options + platform page. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## Redflix
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -659,19 +672,6 @@
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Has a good sorting page with network collections / trending, but could use a bit more in terms of discovery. 🟡
 1. Disabling ads on top of site removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## Cinema Deck
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is very nice and modern feeling. ✔️
-1. The site has watch lists and you can login to sync them across devices. ✔️
-1. Site has good sorting options + platform page. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
