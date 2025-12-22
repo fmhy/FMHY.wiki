@@ -873,6 +873,19 @@
 ***
 # Single Server
 
+## NEPU
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does have episode auto-next across all servers. ✔️
+1. Sites UI and player are both good, feel modern. ✔️
+1. Site tracks last thing watched, but is otherwise lacking watch lists and history. 🟡
+1. Site has some sorting options, but more content discoverability options would be nice. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## EE3
 ### Score: 15/18
 1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
@@ -897,19 +910,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
-
-***
-## NEPU
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. Sites UI and player are both good, feel modern. ✔️
-1. Site tracks last thing watched, but is otherwise lacking watch lists and history. 🟡
-1. Site has some sorting options, but more content discoverability options would be nice. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
 
 ***
 ## LookMovie
