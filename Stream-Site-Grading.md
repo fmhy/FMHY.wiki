@@ -403,19 +403,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## OnionPlay
-### Score: 9/18
-1. Has movies, TV, 1080p, but no adjustable quality, anime, or subtitles. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is nice and feels modern. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well, but doesn't look too great on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
 ## MP4Hydra
 ### Score: 9/18
 1. Has movies, 1080p, and subtitles but no TV, anime or adjustable quality. 🟡
