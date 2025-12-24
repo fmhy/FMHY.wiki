@@ -245,19 +245,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## StreamM4u
-### Score: 9/18
-1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Site feels dated, lots of room for improvement. ❌
-1. Site does not have watch lists, continue watching or history. ❌
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Uses a custom version of JW player. ✔️
-
-***
 ## BFLIX
 ### Score: 8/18
 1. Has movies, TV, 1080p, adjustable quality, but no anime or subtitles. 🟡
@@ -282,6 +269,19 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
+
+***
+## StreamM4u
+### Score: 7/18
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. Site feels dated, lots of room for improvement. ❌
+1. Site does not have watch lists, continue watching or history. ❌
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Does not have a custom player. ❌
 
 ***
 ## StreamDB
@@ -320,6 +320,19 @@
 1. Site has some sorting options, but more content discoverability options would be nice. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site works well, but doesn't look too great on mobile. 🟡
+1. Site does not have a custom player. ❌
+
+***
+## Cineb
+### Score: 6/18
+1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
+1. 5 sources, but does not auto-switch if ones fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Site feels dated, lots of room for improvement. ❌
+1. Site has watch lists, and they can be synced across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
 ***
