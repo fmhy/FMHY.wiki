@@ -325,7 +325,7 @@
 ***
 ## Cineb
 ### Score: 6/18
-1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
+1. Has movies, TV, anime, 1080p, but no subtitles or adjustable quality. 🟡
 1. 5 sources, but does not auto-switch if ones fails. ❌
 1. Site does not have episode auto-next. ❌
 1. Site feels dated, lots of room for improvement. ❌
