@@ -1029,19 +1029,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## ZXCSTREAM
-### Score: 9/18
-1. Has movies, TV, 1080p and subtitles, but no anime or adjustable quality. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Site has nice UI and feels modern. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## CineGo
 ### Score: 8/18
 1. Has movies, TV, 1080p, and subtitles but no anime or adjustable quality. 🟡
