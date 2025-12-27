@@ -1029,8 +1029,8 @@
 1. Site does not have a custom player. ❌
 
 ***
-ZXCSTREAM
-Score: 9/18
+## ZXCSTREAM
+### Score: 9/18
 1. Has movies, TV, 1080p and subtitles, but no anime or adjustable quality. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does not have episode auto-next. ❌
