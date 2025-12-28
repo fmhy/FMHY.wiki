@@ -549,6 +549,19 @@
 1. Site uses custom version of movie-web player (player 2). ✔️
 
 ***
+## Willow
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next across all servers. ✔️
+1. UI is good, feels very modern and search shows results as you type. ✔️
+1. Site has bookmarks and watch history, and they can be synced across devices. ✔️
+1. Has a good sorting page with network collections / trending and good search options. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Beech
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -583,19 +596,6 @@
 1. Site has nice UI and feels modern. ✔️
 1. The site cross-device library sync option in settings. ✔️
 1. Has good sorting and gives users recommendations based on watchlist contents. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Willow
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. UI is good, feels very modern and search shows results as you type. ✔️
-1. Site has bookmarks and watch history, and they can be synced across devices. ✔️
-1. Has a good sorting page with network collections / trending and good search options. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
