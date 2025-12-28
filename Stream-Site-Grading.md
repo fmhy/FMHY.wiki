@@ -21,7 +21,7 @@
 - [Streaming Sites](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#streaming-sites)
 - [Single Server](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#single-server)
 - [Stream Aggregators](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#stream-aggregators)
-- [API Frontends](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#api-frontends)
+- [Embed Frontends](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#embed-frontends)
 
 # Streaming Sites
 
@@ -718,7 +718,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-# API Frontends
+# Embed Frontends
 
 ## AuroraScreen
 ### Score: 17/18
