@@ -10,7 +10,8 @@
 **Backup Sites** (Unofficial)
 
 * [fmhy.bid](https://fmhy.bid/)
-* [fmhy.jbugel.xyz](https://fmhy.jbugel.xyz/ )
+* [fmhy.samidy.com](https://fmhy.samidy.com/)
+* [fmhy.jbugel.xyz](https://fmhy.jbugel.xyz/)
 * [fmhy.artistgrid.cx](https://fmhy.artistgrid.cx/), [2](https://fmhy.artistgrid.pp.ua/), [3](https://fmhy.blooketbot.me/), [4](https://fmhy.joyconlab.net/), [5](https://fmhy.monochrome.tf/), [6](https://fmhy.piperagossip.org/), [7](https://fmhy.pp.ua/), [8](https://fmhy.prigoana.com/), [9](https://fmhy.prigoana.pp.ua/)
 * [a-fmhy](https://a-fmhy.pages.dev/) / [GitHub](https://github.com/LandWarderer2772/A-FMHY) (amoled theme)
 * [fmhy.xyz](https://fmhy.xyz/) (safe for work)
