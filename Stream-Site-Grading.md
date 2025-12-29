@@ -585,7 +585,7 @@
 1. Has a solid AI recommendation bot, collections, and good sorting options. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (third player). ✔️
+1. Site does have a custom player (first / third player). ✔️
 
 ***
 ## FlyX
