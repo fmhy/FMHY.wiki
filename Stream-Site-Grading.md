@@ -15,7 +15,7 @@
 
 * Keep in mind that requirements for each criteria, as well as new criteria, will sometimes be added or adjusted if we feel it's needed.
 
-#### Backup: https://fmhy-grading.pages.dev/
+**Backup**: https://fmhy-grading.pages.dev/
 
 ***
 **Table of Contents**
