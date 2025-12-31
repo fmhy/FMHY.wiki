@@ -616,6 +616,19 @@
 1. Site does have a custom movie-web player. ✔️
 
 ***
+## HydraHD
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Custom player has auto-switch built in. ✔️
+1. Enabling auto-next disables all servers missing it. ✔️
+1. Sites UI is good, feels modern and unique. ✔️
+1. Has continue watching + favorites, and you can login to sync them across devices. ✔️
+1. Has good sorting options and keyword based search. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Customized version of artplayer.js. ✔️
+
+***
 ## PrimeShows
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -733,19 +746,6 @@
 1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
 1. Site does not work well on mobile. ✔️
 1. Site does have a custom player (second). ✔️
-
-***
-## HydraHD
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Enabling auto-next disables all servers missing it. ✔️
-1. Sites UI is good, feels modern and unique. ✔️
-1. Has continue watching + favorites, and you can login to sync them across devices. ✔️
-1. Has good sorting options and keyword based search. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Customized version of artplayer.js. ✔️
 
 ***
 ## TMovie
