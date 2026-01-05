@@ -643,3 +643,10 @@ YTS / Yify has many fake ripoff sites out there, make 100% sure you're on one of
 #### m0nkrus
 
 ![image](https://github.com/user-attachments/assets/3d463300-098d-4392-8710-84dcb7b47a03)
+
+***
+
+#### 1337x Ranks
+
+<img width="595" height="295" alt="image" src="https://github.com/user-attachments/assets/5ab2dd98-dfb7-48bf-80e9-d9416474c9c4" />
+
