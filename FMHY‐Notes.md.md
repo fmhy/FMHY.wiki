@@ -648,5 +648,4 @@ YTS / Yify has many fake ripoff sites out there, make 100% sure you're on one of
 
 #### 1337x Ranks
 
-<img width="595" height="295" alt="image" src="https://github.com/user-attachments/assets/5ab2dd98-dfb7-48bf-80e9-d9416474c9c4" />
-
+<img width="715" height="237" alt="image" src="https://github.com/user-attachments/assets/f277ce9c-0abd-4fde-8ab3-086001414604" />
