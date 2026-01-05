@@ -419,6 +419,17 @@ Its highly recommended to stick to dodi's 1337x page or main website, as sites t
 
 ***
 
+#### 1337x Ranks
+
+* :black_large_square:  Black - Admin
+* :green_square: Green - Moderator
+* :blue_square:  Blue - VIP (Very Trusted)
+* :yellow_square: Yellow - Uploader (Trusted)
+* :red_square:  Red - Trial Uploader
+* :white_large_square:  Grey - User
+
+***
+
 #### FreeGOGPCGames Note
 
 Many titles on the site are the older versions of the installers. The digital signature on the installer is signed by GOG Limited, which is the old company name before it was merged with GOG Sp. z o.o and all digital file signatures were updated to reflect this name change.
@@ -643,9 +654,3 @@ YTS / Yify has many fake ripoff sites out there, make 100% sure you're on one of
 #### m0nkrus
 
 ![image](https://github.com/user-attachments/assets/3d463300-098d-4392-8710-84dcb7b47a03)
-
-***
-
-#### 1337x Ranks
-
-<img width="715" height="237" alt="image" src="https://github.com/user-attachments/assets/f277ce9c-0abd-4fde-8ab3-086001414604" />
