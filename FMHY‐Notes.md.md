@@ -175,7 +175,7 @@ Eruda Console for mobile browsers bookmarklet:
 
 #### Sport7
 
-Note that many sites use this player, but Sport7 / USTVGo are their main sites. 
+Note that many sites use this player, but Sport7 is their main site.
 
 ***
 
