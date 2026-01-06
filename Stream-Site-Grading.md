@@ -100,7 +100,7 @@
 1. Sites UI is good, feels modern and unique. ✔️
 1. Site has watch lists, and you can login to sync them across devices. ✔️
 1. Gives recommendations on movie pages + has AI recommendation bot. ✔️
-1. Disabling ads in settings (signup) removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (second player). ✔️
 
