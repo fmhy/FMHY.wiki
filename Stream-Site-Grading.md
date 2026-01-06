@@ -1037,7 +1037,7 @@
 ## ZXCSTREAM
 ### Score: 9/18
 1. Has movies, TV, 1080p and subtitles, but no anime or adjustable quality. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
 1. Site does not have episode auto-next. ❌
 1. Site has nice UI and feels modern. ✔️
 1. Site does not have watch lists, continue watching or history. ❌
