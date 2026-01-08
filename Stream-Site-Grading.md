@@ -564,14 +564,14 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Beech
+## bCine
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed, beech player) sources if they fail. ✔️
 1. Site does have episode auto-next on its non-embed beech player. ✔️
 1. UI is nice, feels modern, search shows results as you type. ✔️
 1. Site has watch lists + favorites, and they can be synced across devices. ✔️
-1. Site has sorting, and when you login + rate items it'll give you recs based on those. ✔️
+1. Site has sorting, collections, and when you login + rate items it'll give you recs based on those. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (beech player). ✔️
