@@ -179,12 +179,6 @@ Note that many sites use this player, but Sport7 is their main site.
 
 ***
 
-#### Canta
-
-APKs are not removed, they are hidden. This is for safety in case of bootloop you will only need to perform a factory reset.
-
-***
-
 #### Android Spotify Note
 
 Many modded apks are buggy as of now and may not work at all.
