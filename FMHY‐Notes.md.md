@@ -419,7 +419,7 @@ Its highly recommended to stick to dodi's 1337x page or main website, as sites t
 
 ***
 
-#### 1337x Ranks
+#### Ranks 1337x
 
 * :black_large_square:  Black - Admin
 * :green_square: Green - Moderator
