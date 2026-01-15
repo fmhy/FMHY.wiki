@@ -326,6 +326,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## Cineb
+### Score: 6/18
+1. Has movies, TV, anime, 1080p, but no subtitles or adjustable quality. 🟡
+1. 5 sources, but does not auto-switch if ones fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Site feels dated, lots of room for improvement. ❌
+1. Site has watch lists, and they can be synced across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1.  Site does not have a custom player. ❌
+
+***
 ## ProjectFreeTV
 ### Score: 5/18
 1. Has movies and TV, but no anime, 1080p, adjustable quality, or subtitles. ❌
