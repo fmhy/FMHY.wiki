@@ -1022,6 +1022,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## VIBLIX
+### Score: 10/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is fine but has room for improvement. 🟡
+1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## Nova / Altair
 ### Score: 9/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
