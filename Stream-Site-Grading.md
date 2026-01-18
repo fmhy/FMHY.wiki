@@ -643,19 +643,6 @@
 1. Site uses custom version of movie-web player. ✔️
 
 ***
-## VoidFlix
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (custom third player) sources if they fail. ✔️
-1. Site have episode auto-next on (custom third player). ✔️
-1. Sites UI is solid, feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting and AI recommendations. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site uses a customized version of artplayer.js. ✔️
-
-***
 ## Bludclart
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -761,6 +748,18 @@
 
 ***
 # Embed Frontends
+
+## VoidFlix
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (custom third player) sources if they fail. ✔️
+1. Site have episode auto-next on (custom third player). ✔️
+1. Sites UI is solid, feels modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and AI recommendations. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site uses a customized version of artplayer.js. ✔️
 
 ## AuroraScreen
 ### Score: 17/18
