@@ -618,6 +618,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## AuroraScreen
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its custom player sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels unique and modern. ✔️
+1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
+1. Has good sorting, collections, search and mood picker. ✔️
+1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
+1. Site does not work well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## HydraHD
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -774,18 +787,6 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site uses a customized version of artplayer.js. ✔️
-
-## AuroraScreen
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site have episode auto-next on (custom second player). ✔️
-1. Sites UI is good, feels unique and modern. ✔️
-1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
-1. Has good sorting, collections, search and mood picker. ✔️
-1. New tab/window popup ads can be turned off in settings, can be used without an adblocker. ✔️
-1. Site does not work well on mobile. ✔️
-1. Site does have a custom player (second). ✔️
 
 ***
 ## TMovie
