@@ -906,6 +906,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## Streamr
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is fine but has room for improvement. 🟡
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Decent sorting options, collections and built in mood based recommendation tool. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## LunaStream
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
