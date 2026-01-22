@@ -542,7 +542,7 @@
 ## bCine
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed, beech player) sources if they fail. ✔️
+1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
 1. Site does have episode auto-next on its non-embed beech player. ✔️
 1. UI is nice, feels modern, search shows results as you type. ✔️
 1. Site has watch lists + favorites, and they can be synced across devices. ✔️
