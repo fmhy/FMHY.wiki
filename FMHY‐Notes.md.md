@@ -1,1 +1,1 @@
-Moved: https://github.com/fmhy/edit/tree/main/docs/.vitepress/notes
+https://github.com/fmhy/edit/tree/main/docs/.vitepress/notes
