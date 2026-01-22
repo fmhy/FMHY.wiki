@@ -129,14 +129,6 @@ The site is safe, but they are known for mislabeling things like RockMods releas
 
 ***
 
-#### APKMirror Extensions
-
-* https://addons.mozilla.org/en-US/firefox/addon/toolbox-google-play-store/ 
-* https://chrome.google.com/webstore/detail/toolbox-for-google-play-s/fepaalfjfchbdianlgginbmpeeacahoo
-* https://addons.opera.com/en/extensions/details/toolbox-for-google-play-storetm/
-
-***
-
 #### TinyURL Note
 
 To reveal the destination URL, replace "www" with "preview" in the URL like so:
@@ -278,16 +270,6 @@ Note that Sanet has been known to host things like KMS Matrix, so its best to av
 
 ***
 
-#### Advanced Logic Calculators
-
-* analytic tableaux generator: https://www.umsu.de/trees/
-* natural deduction proof checker: https://proofs.openlogicproject.org/
-* propositional logic calculator (finds models): https://www.inf.unibz.it/~franconi/teaching/propcalc/
-* a tutorial on sequent calculus: http://logitext.mit.edu/tutorial
-* modal logic playground (for constructing models): https://rkirsling.github.io/modallogic/
-
-***
-
 #### SD Maid 
 
 Google play version is paid. Press donate to unlock the app on F-Droid and GitHub versions. 
@@ -321,18 +303,6 @@ Note that though it has repacks in the name, its not actually a repack site.
 #### Filelu Warning
 
 According to their FAQ question "When will my files expire?", you must login to your account at least once every 180 days to prevent your account being deleted.
-
-***
-
-#### SoftArchive Mirrors
-
-- https://sanet.download/
-- https://softarchive.is/
-- https://sanet.lc/
-- https://sanet.ws/
-- https://sanet.st/
-- https://sanet.sb/
-- https://soft.ac/
 
 ***
 
@@ -478,42 +448,6 @@ Its not recommended to use these unless you know what you're doing. Always resea
 
 ***
 
-#### ScrollAnywhere Addons
-
-* https://addons.mozilla.org/en-US/firefox/addon/scroll_anywhere/
-* https://chrome.google.com/webstore/detail/scrollanywhere/jehmdpemhgfgjblpkilmeoafmkhbckhi
-* https://addons.opera.com/en/extensions/details/scrollanywhere/?display=en
-
-***
-
-#### Clipboard2File Addons
-
-* https://github.com/vord1080/clipboard2file/
-* https://github.com/daijro/Clipboard2File-Chrome
-
-***
-
-#### YouTube Tweaks
-
-* https://addons.mozilla.org/firefox/addon/youtube-tweaks/
-* https://chrome.google.com/webstore/detail/youtube-tweaks/oeakphpfoaeggagmgphfejmfjbhjfhhh
-
-***
-
-#### PrintEditWe Addons
-
-* https://addons.mozilla.org/en-US/firefox/addon/print-edit-we/
-* https://chrome.google.com/webstore/detail/print-edit-we/olnblpmehglpcallpnbgmikjblmkopia
-
-***
-
-#### SavePageWe
-
-* https://addons.mozilla.org/en-US/firefox/addon/save-page-we/
-* https://chrome.google.com/webstore/detail/save-page-we/dhhpefjklgkmgeafimnjhojgjamoafof
-
-***
-
 #### Better Reasoning
 
 For better reasoning, switch mode to "think deeper"
@@ -540,13 +474,6 @@ If your initial search doesn't work, trying searching the same term again within
 
 ***
 
-#### Forest Extensions
-
-* https://addons.mozilla.org/en-US/firefox/addon/forest-stay-focused-be-present/
-* https://chrome.google.com/webstore/detail/forest-stay-focused-be-pr/kjacjjdnoddnpbbcjilcajfhhbdhkpgk
-
-***
-
 #### Jdownloader 
 
 Keep in mind the link on their frontpage is sponsored and has adware, but jdownloader2 which is linked on fmhy, does not contain any adware. 
@@ -565,20 +492,6 @@ or pressing download on the FileZilla website, and then clicking "additional dow
 `user: edith` 
 `pw: jarvis`
 
-***
-
-#### Alt Twitch Player Extensions
-
-* https://addons.mozilla.org/en-US/firefox/addon/twitch_5/
-* https://chrome.google.com/webstore/detail/alternate-player-for-twit/bhplkbgoehhhddaoolmakpocnenplmhf
-
-***
-
-#### Tabiverse Extensions
-
-* https://addons.mozilla.org/firefox/addon/tabiverse/
-* https://chromewebstore.google.com/detail/hpplgjkooibhfkmmepoikcjpadcojcik
- 
 ***
 
 #### MVSEP Note
