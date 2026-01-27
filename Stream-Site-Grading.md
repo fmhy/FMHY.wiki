@@ -748,6 +748,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Auto Embed
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through sources if one fails. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is fine but has room for improvement. 🟡
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Site decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
+1. Uses custom version of vidstack player. ✔️
+
+***
 ## QuickWatch
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
