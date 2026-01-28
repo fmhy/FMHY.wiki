@@ -209,6 +209,19 @@
 1. Uses does have custom player. ✔️
 
 ***
+## IceFY
+### Score: 11/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is alright but has room for improvement. 🟡
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
+1. Uses custom version of vidstack player. ✔️
+
+***
 ## Smashystream
 ### Score: 10/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
