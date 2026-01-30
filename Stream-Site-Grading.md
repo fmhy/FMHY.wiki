@@ -512,7 +512,6 @@
 ***
 # Stream Aggregators
 
-***
 ## Flixer / Hexa
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -759,6 +758,19 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
 1. Uses custom version of vidstack player. ✔️
+
+***
+## Moviebay
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Nice UI, looks good + feels modern. ✔️
+1. Has no watch lists, continue watching or history. ❌
+1. Site has decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## QuickWatch
