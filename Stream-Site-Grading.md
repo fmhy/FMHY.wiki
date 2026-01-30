@@ -1127,19 +1127,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## Nova / Altair
-### Score: 9/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does not have episode auto-next. ❌
-1. Sites UI is very clean and easy to use. ✔️
-1. Site does have watch lists, but you can't sync them across devices. 🟡
-1. Has recommendations on movie pages, good sorting, a random button. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## Ask4Movie
 ### Score: 9/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
