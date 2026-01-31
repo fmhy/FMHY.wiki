@@ -892,6 +892,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## SanuFlix 
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is solid, feels clean and unique, has good settings. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Gives recommendations based on watched, and has decent collections. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
+1. Site does not have a custom player. ❌
+
+***
 ## AlienFlix
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
