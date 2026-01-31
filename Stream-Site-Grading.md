@@ -1165,6 +1165,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## MovieBite
+### Score: 9/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is solid, feels clean and modern. ✔️
+1. Site does not have watch lists, continue watching or history. ❌
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
+1. Site does not have a custom player. ❌
+
+***
 ## CineGo
 ### Score: 8/18
 1. Has movies, TV, 1080p, and subtitles but no anime or adjustable quality. 🟡
