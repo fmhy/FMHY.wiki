@@ -85,7 +85,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next across all servers. ✔️
 1. Site has nice UI and feels modern. ✔️
-1. Site has continue watching and watch lists, and you can sync them across devices. ✔️
+1. Site has continue watching / progress and profile history + watch lists, and you can sync them across devices. ✔️
 1. Has AI for recommendations, mood based recs and good sorting. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
