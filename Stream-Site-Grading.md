@@ -183,6 +183,19 @@
 1. Uses highly customized version of vidstack player. ✔️
 
 ***
+## Cinema.BZ
+### Score: 16/18
+1. Has movies, TV, anime, 1080p and subtitles, but no adjustable quality. 🟡
+1. Auto-switches to next source if first fails. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists + history, and they can be synced across devices. ✔️
+1. Has a decent sorting + a random button, but could use more in terms of content discoverability and sorting. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## FilmCave
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -192,19 +205,6 @@
 1. The site has watch lists + continue watching, but no login to sync. 🟡
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Cinema.BZ
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, but no adjustable quality, or subtitles. 🟡
-1. Auto-switches to next source if first fails. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists, but they cannot be synced across devices. 🟡
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
