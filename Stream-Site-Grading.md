@@ -63,7 +63,7 @@
 1. It has a recommendations, collections, and an AI. ✔️
 1. Disabling ads in settings, or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does use custom version of artplayer. ✔️
+1. Site does use custom player. ✔️
 
 ***
 ## P-Stream
