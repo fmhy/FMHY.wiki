@@ -914,7 +914,7 @@
 1. Site has collections + AI, but is otherwise lacking sorting options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (player 2). ✔️
+1. Site does have a custom player (player 2/3). ✔️
 
 ***
 ## MovieBite
