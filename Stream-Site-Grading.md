@@ -904,6 +904,19 @@
 1. Site uses a customized version of artplayer.js. ✔️
 
 ***
+## Anixtv
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has collections + AI, but is otherwise lacking sorting options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player (player 2). ✔️
+
+***
 ## MovieBite
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -964,19 +977,6 @@
 1. Site has nice UI and feels modern. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Site has decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## Anixtv
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site has collections + AI, but is otherwise lacking sorting options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
