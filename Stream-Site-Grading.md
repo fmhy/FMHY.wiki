@@ -538,18 +538,6 @@
 ***
 # Stream Aggregators
 
-## P-Stream (Fork)
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
-1. Very nice UI, search works well, lots of user settings. ✔️
-1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has good sorting + random suggestions and editor picks. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site uses custom version of movie-web player. ✔️
-
 ***
 ## Flixer / Hexa
 ### Score: 18/18
@@ -559,6 +547,19 @@
 1. Very nice UI, search works well, lots of user settings. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Gives recommendations based on what a user watches or lists. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## FlyX
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next across all servers. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. The site cross-device library sync option in settings. ✔️
+1. Has good sorting and gives users recommendations based on watchlist contents. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
@@ -642,17 +643,17 @@
 1. Site does have a custom player (first / third player). ✔️
 
 ***
-## FlyX
+## P-Stream (Fork)
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next across all servers. ✔️
-1. Site has nice UI and feels modern. ✔️
-1. The site cross-device library sync option in settings. ✔️
-1. Has good sorting and gives users recommendations based on watchlist contents. ✔️
+1. Very nice UI, search works well, lots of user settings. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has good sorting + random suggestions and editor picks. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
+1. Site uses custom version of movie-web player. ✔️
 
 ***
 ## Poprink
