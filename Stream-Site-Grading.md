@@ -1244,19 +1244,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## Mjland
-### Score: 10/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feel modern. ✔️
-1. The site has continue watching, but no login to sync. 🟡
-1. Good sorting, gives recommendations based on watched, but could use better sorting. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## StreamGoblin
 ### Score: 10/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
