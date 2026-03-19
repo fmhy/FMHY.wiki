@@ -913,7 +913,7 @@
 1. Sites UI is good, feels modern. ✔️
 1. The site has watch lists, but they can be synced across devices. ✔️
 1. Site has good sorting + gives recommendations on homepage based on watched content. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
