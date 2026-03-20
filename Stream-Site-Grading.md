@@ -300,19 +300,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## MovieHD
-### Score: 8/18
-1. Has movies, 1080p, and subtitles but no TV, anime or adjustable quality. 🟡
-1. 3+ sources but does not auto-switch if ones fails. ❌
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Sites UI is fine but has room for improvement. 🟡
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site has decent sorting but is otherwise lacking in terms of content discoverability. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## StreamM4u
 ### Score: 7/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
@@ -1188,19 +1175,6 @@
 1. The site has lists + history, but no login to sync. 🟡
 1. Good sorting, gives recommendations based on watched. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## KrakenFlix
-### Score: 10/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is fine but has room for improvement. ✔️
-1. The site has watch lists, but they cannot be synced across devices. 🟡
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
