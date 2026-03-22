@@ -183,19 +183,6 @@
 1. Uses highly customized version of vidstack player. ✔️
 
 ***
-## FilmCave
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. 6+ sources and does auto-switch through (non-embed, first player) sources if one fails. ✔️
-1. Site does have episode auto-next on (non-embed, first player). ✔️
-1. Sites UI is good, looks nice and feels modern. ✔️
-1. The site has watch lists + continue watching, but no login to sync. 🟡
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## PopcornMovies
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -207,6 +194,19 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Uses does have custom player. ✔️
+
+***
+## FilmCave
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. 6+ sources and does auto-switch through (non-embed, first player) sources if one fails. ✔️
+1. Site does have episode auto-next on (non-embed, first player). ✔️
+1. Sites UI is good, looks nice and feels modern. ✔️
+1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## Cinetaro
