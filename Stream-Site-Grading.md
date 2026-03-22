@@ -189,7 +189,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. UI is very good, modern looking with lots to look at. ✔️
-1. Has watch lists and history, and you can login to sync them across devices. ✔️
+1. Has watch lists, continue watching, and history, and you can login to sync them across devices. ✔️
 1. Has good sorting and collections. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
