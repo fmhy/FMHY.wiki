@@ -1,4 +1,13 @@
 **What we look for**:
+1. * Does it have movies, TV, anime, 1080p, and subtitles? Can the quality be adjusted?
+1. * Does it auto-switch through, none, some, or all of its sources when one fails?
+1. * Does it automatically go to a shows next episode, and play it without user input, across all servers?
+1. * How are the site's UI, player and search? What sort of user settings does it have?
+1. * Does it have watch lists, history or continue watching? Can you sync lists across devices?
+1. * Any discovery tools like recs based on watched content, collections, sorting, AI, mood based, etc?
+1. * Are new tab/window popups on the site non-existent, slightly irritating, or almost constant?
+1. * How is the sites mobile optimization? Does it look good and work well?
+1. * Does it have a custom player (built from ground up, or highly customized ver of another player) or no custom player?
 
 ✔️= 2 points
 🟡= 1 point
