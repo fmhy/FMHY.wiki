@@ -1,13 +1,4 @@
 **What we look for**:
-1. * Does it have movies, TV, anime, 1080p, and subtitles? Can the quality be adjusted?
-1. * Does it auto-switch through, none, some, or all of its sources when one fails?
-1. * Does it automatically go to a shows next episode, and play it without user input, across all servers?
-1. * How are the site's UI, player and search? What sort of user settings does it have?
-1. * Does it have watch lists, history or continue watching? Can you sync lists across devices?
-1. * Any discovery tools like recs based on watched content, collections, sorting, AI, mood based, etc?
-1. * Are new tab/window popups on the site non-existent, slightly irritating, or almost constant?
-1. * How is the sites mobile optimization? Does it look good and work well?
-1. * Does it have a custom player (built from ground up, or highly customized ver of another player) or no custom player?
 
 ✔️= 2 points
 🟡= 1 point
@@ -861,6 +852,19 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
 1. Uses custom version of vidstack player. ✔️
+
+***
+## Stigstream
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Nice UI that feels modern. ✔️
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 # Embed Frontends
