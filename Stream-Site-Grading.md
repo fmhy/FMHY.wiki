@@ -1,7 +1,7 @@
 **What we look for**:
 1. * Does it have movies, TV, anime, 1080p, and subtitles? Can the quality be adjusted?
-1. * Does it auto-switch through, none, some, or all of its sources when one fails?
-1. * Does it automatically go to a shows next episode, and play it without user input, across all servers?
+1. * Does it auto-switch through backup sources when first fails?
+1. * Does it automatically go to a shows next episode, and play it without user input?
 1. * How are the site's UI, player and search? What sort of user settings does it have?
 1. * Does it have watch lists, history or continue watching? Can you sync lists across devices?
 1. * Any discovery tools like recs based on watched content, collections, sorting, AI, mood based, etc?
@@ -196,6 +196,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Movish
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Does auto-switch through sources if one fails. ✔️
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is good, feels modern + has good search. ✔️
+1. Has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and collections. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Cinevibe
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -233,19 +246,6 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Uses a custom version of JW player. ✔️
-
-***
-## Movish
-### Score: 11/18
-1. Has movies, TV, anime, 1080p and subtitles, but no adjustable quality. 🟡
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good and feels modern. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Has decent sorting and collections. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
 
 ***
 ## Smashystream
