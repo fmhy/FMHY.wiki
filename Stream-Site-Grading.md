@@ -250,7 +250,7 @@
 ***
 ## GaiaFlix
 ### Score: 12/18
-1. Has movies, TV, anime 1080p, and subtitles, but no adjustable quality. 🟡
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
 1. Auto-switches through its sources if they fail. ✔️
 1. Site does not have episode auto-next. ❌
 1. UI is alright but has room for improvement. 🟡
