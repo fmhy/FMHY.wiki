@@ -248,6 +248,19 @@
 1. Uses a custom version of JW player. ✔️
 
 ***
+## GaiaFlix
+### Score: 12/18
+1. Has movies, TV, anime 1080p, and subtitles but no adjustable quality. 🟡
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. UI is alright but has room for improvement. 🟡
+1. The site has history, and you can login to sync across devices. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses custom version of vidstack player. ✔️
+
+***
 ## Smashystream
 ### Score: 10/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
