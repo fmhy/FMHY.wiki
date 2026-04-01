@@ -235,19 +235,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## KrakenFlix
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is solid and feels modern. ✔️
-1. Has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has decent sorting but is otherwise lacking in terms of content discoverability. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## GaiaFlix
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
@@ -1015,6 +1002,19 @@
 1. UI is good, feels modern, easy to navigate. ✔️
 1. Site has continue watching, watch lists, and favorites, but you can't sync them across devices. 🟡
 1. Site has good sorting + a AI to help discover new content . ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
+## KrakenFlix
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is solid and feels modern. ✔️
+1. Has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has decent sorting but is otherwise lacking in terms of content discoverability. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
