@@ -368,7 +368,7 @@
 # Single Server
 
 ## NEPU
-### Score: 16/18
+### Score: 17/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does have episode auto-next across all servers. ✔️
@@ -471,21 +471,8 @@
 1. Site uses a highly customized version of artplayer.js. ✔️
 
 ***
-## Movies4F
-### Score 7/18
-1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Site feels dated, lots of room for improvement. ❌
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site has decent sorting but is otherwise lacking in terms of content discoverability. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site works well, but doesn't look too great on mobile. 🟡
-1. Site does not have a custom player. ❌
-
-***
 ## FshareTV
-### Score 7/18
+### Score 8/18
 1. Has TV, anime, 1080p, adjustable quality, and subtitles, but no movies. 🟡
 1. 3 servers but does not auto-switch if one fails. ❌
 1. Site only has movies so it doesn't need auto-switch. 🟡
@@ -902,6 +889,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Pulp
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is solid, feels modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Auto Embed
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -913,19 +913,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
 1. Uses custom version of vidstack player. ✔️
-
-***
-## Pulp
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is solid, feels modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
 
 ***
 # Embed Frontends
