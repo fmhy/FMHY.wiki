@@ -538,19 +538,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Cinezo
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles, also has Spanish / Italian dubs. ✔️
-1. Auto-switches through all its (non-embed, second player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, second player). ✔️
-1. Sites UI is good, feels modern, smooth and unique. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has mood based recs, recs based on what you watch, genre filters, franchise collections, platform collections, and similar movies on pages. ✔️
-1. Disabling ads (bottom left of site) removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## FlyX
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -560,19 +547,6 @@
 1. The site cross-device library sync option in settings. ✔️
 1. Has good sorting and gives users recommendations based on watchlist contents. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## bCine
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
-1. Site does have episode auto-next on its non-embed beech player. ✔️
-1. UI is nice, feels modern, search shows results as you type. ✔️
-1. Site has watch lists + favorites, and they can be synced across devices. ✔️
-1. Site has sorting, collections, and when you login + rate items it'll give you recs based on those. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
@@ -588,19 +562,6 @@
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (vidlink + works w/ primevid). ✔️
-
-***
-## VidBox
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Main player has server auto switch. ✔️
-1. Main server have episode auto-next. ✔️
-1. Sites UI is good, looks very nice and feels modern. ✔️
-1. Site has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has good sorting options, franchise collections, and a AI recommendation bot. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
 
 ***
 ## CinemaOS
@@ -720,6 +681,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Cinezo
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles, also has Spanish / Italian dubs. ✔️
+1. Auto-switches through all its (non-embed, second player) sources if they fail. ✔️
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is good, feels modern, smooth and unique. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has mood based recs, recs based on what you watch, genre filters, franchise collections, platform collections, and similar movies on pages. ✔️
+1. Disabling ads (bottom left of site) removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## HydraHD
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -742,6 +716,32 @@
 1. Site has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting, and collections, but is otherwise lacking content discoverability options. 🟡
 1. Disabling ads (top of site) removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## VidBox
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Main player has server auto switch. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, looks very nice and feels modern. ✔️
+1. Site has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has good sorting options, franchise collections, and a AI recommendation bot. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## bCine
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. UI is nice, feels modern, search shows results as you type. ✔️
+1. Site has watch lists + favorites, and they can be synced across devices. ✔️
+1. Site has sorting, collections, and when you login + rate items it'll give you recs based on those. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
