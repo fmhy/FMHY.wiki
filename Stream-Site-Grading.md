@@ -486,7 +486,7 @@
 ***
 ## FshareTV
 ### Score 8/18
-1. Has TV, anime, 1080p, adjustable quality, and subtitles, but no movies. 🟡
+1. Has movies, 1080p, adjustable quality, and subtitles, but no TV or anime. 🟡
 1. 3 servers but does not auto-switch if one fails. ❌
 1. Site only has movies so it doesn't need auto-switch. 🟡
 1. UI is decent but has room for improvement. 🟡
