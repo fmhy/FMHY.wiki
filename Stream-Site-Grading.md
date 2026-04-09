@@ -956,6 +956,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## KrakenFlix
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is solid and feels modern. ✔️
+1. Has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has decent sorting and content collections. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## Redflix
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -991,19 +1004,6 @@
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Site has good sorting + collections, but could use a bit more in terms of discovery options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## KrakenFlix
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is solid and feels modern. ✔️
-1. Has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has decent sorting and content collections. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
