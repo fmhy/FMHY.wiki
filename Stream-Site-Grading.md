@@ -681,6 +681,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## FilmyTime
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI looks nice and feels modern. ✔️
+1. The site has history, and you can login to sync across devices. ✔️
+1. Has decent sorting, mood based, and recs based on watched content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## HydraHD
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -900,19 +913,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
 1. Uses custom version of vidstack player. ✔️
-
-***
-## FilmyTime
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is alright but has room for improvement. 🟡
-1. The site has watch lists + continue watching, but no login to sync. 🟡
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
 
 ***
 ## GaiaFlix
