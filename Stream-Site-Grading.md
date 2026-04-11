@@ -434,6 +434,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## ketaflix
+### Score: 10/18
+1. Has movies and TV, but no anime, subtitles, or adjustable quality. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is fine but has room for improvement. 🟡
+1. Site does not have any sort of watchlists. ❌
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## ShowBox
 ### Score: 9/18
 1. Has movies, TV, anime, 1080p, subtitles, but no adjustable quality. 🟡
