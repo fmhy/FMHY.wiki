@@ -1,6 +1,4 @@
-## Current Status: Opem
-
-## https://discord.gg/tZ4eWHcGzh
+## Current Status: Closed
 
 **The FMHY Discord is semi-private.** 
 
