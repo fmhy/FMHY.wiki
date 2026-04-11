@@ -567,7 +567,7 @@
 ## Cinezo
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles, also has Spanish / Italian dubs. ✔️
-1. Auto-switches through all its (non-embed, second player) sources if they fail. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI is good, feels modern, smooth and unique. ✔️
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
