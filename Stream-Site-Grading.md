@@ -1099,6 +1099,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## FilmU
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Does not auto-switch if one fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Sites UI is nice and unique feeling. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has good sorting and decent collections, but could use a bit more in terms of recommendations. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have custom player. ✔️
+
+***
 ## AlienFlix
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
