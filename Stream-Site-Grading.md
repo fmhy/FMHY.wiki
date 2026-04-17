@@ -871,7 +871,7 @@
 1. Nice UI, search works well, feels modern. ✔️
 1. Site has watch lists and you can login to sync them across devices via trakt. ✔️
 1. Has a good sorting and AI recommendation bot. ✔️ 
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
@@ -995,19 +995,6 @@
 ***
 # Embed Frontends
 
-## Flixzy
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (custom third player) sources if they fail. ✔️
-1. Site have episode auto-next on (custom third player). ✔️
-1. Sites UI is solid, feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting and AI recommendations. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site uses a customized version of artplayer.js. ✔️
-
-***
 ## Anixtv
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1019,6 +1006,19 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
+
+***
+## VoidFlix / Flixzy
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is solid, feels modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and AI recommendations. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site uses a customized version of artplayer.js. ✔️
 
 ***
 ## KrakenFlix
@@ -1173,6 +1173,19 @@
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Site has decent sorting + huge list of franchise collections. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
+## 7REELS
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is nice + feels modern. ✔️
+1. Site has continue watching + watch lists, but you can't sync them across devices. 🟡
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
