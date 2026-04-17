@@ -863,6 +863,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## TouStream
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ✔️
+1. Sites UI is good, feels modern, and smooth smooth. ✔️
+1. Site has continue watching + watch lists, and you can sync them across devices via code. ✔️
+1. Site has recs based on watched content, but could use better sorting / filtering options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
+1. Site does have a custom player. ✔️
+
+***
 ## Netplay
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -925,19 +938,6 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## TouStream
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels modern, and smooth smooth. ✔️
-1. Site has continue watching + watch lists, and you can sync them across devices via code. ✔️
-1. Site has recs based on watched content, but could use better sorting / filtering options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
 1. Site does have a custom player. ✔️
 
 ***
