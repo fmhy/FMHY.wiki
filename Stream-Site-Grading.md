@@ -236,9 +236,9 @@
 
 ***
 ## WatchFlix
-### Score: 15/18
+### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next. ✔️
 1. Sites UI and player are both good, feel modern. ✔️
 1. The site has lists + history, but no login to sync. 🟡
