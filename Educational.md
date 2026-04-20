@@ -1146,7 +1146,7 @@
 * [⁠sona pona](https://sona.pona.la/) - Toki Pona Wiki / Minimal Language
 * [⁠nimi.li](https://nimi.li/) or [Linku](https://linku.la/) - Toki Pona Dictionaries
 * [Ithkuil](https://ithkuil.net/) - Ithkuil Learning / Focused on Logical Precision
-* [The Toaq Language](https://toaq.net/) - Toaq Learning Wiki / Course / Focused on Formal Logic ⁠The Toaq Language / [Discord](https://discord.com/invite/BjRry9QtwY)
+* [The Toaq Language](https://toaq.net/) - Toaq Learning Wiki / Course / Focused on Formal Logic / [Discord](https://discord.com/invite/BjRry9QtwY)
 
 ***
 
