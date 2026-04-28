@@ -368,12 +368,12 @@
 # Single Server
 
 ## NEPU
-### Score: 17/18
+### Score: 15/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does have episode auto-next across all servers. ✔️
 1. Sites UI and player are both good, feel modern. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. The site has watch lists but you can't make a free account to use them. ❌
 1. Site has some sorting options, collections and trending lists. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
