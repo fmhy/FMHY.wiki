@@ -630,7 +630,7 @@
 
 ***
 ## bCine
-### Score: 16/18
+### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
