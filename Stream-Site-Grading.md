@@ -510,19 +510,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## SFlix
-### Score: 6/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Only 2 sources and does not auto-switch if one fails. ❌
-1. Site does not have episode auto-next. ❌
-1. UI is fine but has room for improvement. 🟡
-1. Site has no watch lists, continue watching or history. ❌
-1. Site has some sorting options, but more content discoverability options would be nice. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## HollyMovieHD
 ### Score: 6/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality, or subtitles. 🟡
@@ -532,6 +519,19 @@
 1. Has no watch lists, continue watching or history. ❌
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
+## SubSLEPU
+### Score: 6/18
+1. Has movies and TV, but no adjustable quality, anime, or subtitles. ❌
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is fine but has room for improvement. 🟡
+1. Does not have watch lists, history or continue watching. ❌
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
