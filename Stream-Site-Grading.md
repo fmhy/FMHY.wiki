@@ -523,7 +523,7 @@
 1. Site does not have a custom player. ❌
 
 ***
-## SubSLEPU
+## SubSL
 ### Score: 6/18
 1. Has movies and TV, but no adjustable quality, anime, or subtitles. ❌
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
