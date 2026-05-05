@@ -17,7 +17,7 @@
 
 ***
 
-**Star Criteria:** ⭐
+⭐ **Star Criteria:**
 * Sites in main Streaming Sites section must score 18/18 to earn a star. 
 * Stream Aggregators is a more competitive section, so scoring 18/18 here does not guarantee a star, only the opportunity to be considered for one by the community.
 * Single Server and Embed Sites are less competitive, so the score requirements for a star in these sections is lower (14 and 15 currently).
