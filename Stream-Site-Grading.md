@@ -546,19 +546,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## PrimeShows
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has decent sorting and a AI recommendation bot (when logged in). ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Cinezo
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles, also has Spanish / Italian dubs. ✔️
@@ -593,19 +580,6 @@
 1. UI is good, feels very modern and search shows results as you type. ✔️
 1. Site has bookmarks and watch history, and they can be synced across devices. ✔️
 1. Has a good sorting page with network collections / trending and good search options. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## bCine
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is nice, feels modern, search shows results as you type. ✔️
-1. Site has watch lists + favorites, and they can be synced across devices. ✔️
-1. Site has sorting, collections, mood based, and when you login + rate items it'll give you recs based on those. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
@@ -689,6 +663,19 @@
 1. Site does have a custom player (vidlink + works w/ primevid). ✔️
 
 ***
+## dulo.tv
+### Score: 18/18
+* Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+* Auto-switches through all its sources if they fail. ✔️
+* Site does have episode auto-next across all servers. ✔️
+* Sites UI is good, feels modern, smooth and unique. ✔️
+* Site has watch lists, and you can login to sync them across devices. ✔️
+* Has decent sorting, collections, and random button. ✔️
+* Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+* Site looks good + works well on mobile. ✔️
+* Site does have a custom player. ✔️
+
+***
 ## Vyla
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -697,6 +684,45 @@
 1. UI is solid, feels clean and unique, has good settings. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Site has decent sorting + AI recs on search (far right of engine). ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## bCine
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is nice, feels modern, search shows results as you type. ✔️
+1. Site has watch lists + favorites, and they can be synced across devices. ✔️
+1. Site has sorting, collections, mood based, and when you login + rate items it'll give you recs based on those. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## PrimeShows
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has decent sorting and a AI recommendation bot (when logged in). ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## SanuFlix 
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and unique, has good settings. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Gives recommendations based on watched, and has decent collections. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
@@ -713,32 +739,6 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site uses custom version of movie-web player. ✔️
-
-***
-## SanuFlix 
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and unique, has good settings. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Gives recommendations based on watched, and has decent collections. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## dulo.tv
-### Score: 18/18
-* Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-* Auto-switches through all its sources if they fail. ✔️
-* Site does have episode auto-next across all servers. ✔️
-* Sites UI is good, feels modern, smooth and unique. ✔️
-* Site has watch lists, and you can login to sync them across devices. ✔️
-* Has decent sorting, collections, and random button. ✔️
-* Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-* Site looks good + works well on mobile. ✔️
-* Site does have a custom player. ✔️
 
 ***
 ## ZetMoon
