@@ -13,7 +13,11 @@
 🟡= 1 point
 ❌= 0 points
 
-* Keep in mind that requirements for each criteria, as well as new criteria, will sometimes be added or adjusted if we feel it's needed.
+* Sites in Streaming Sites or Stream Aggregator sections must score 18/18 points in order to be considered for a star. Scoring 18 does not guarantee a star, just the opportunity to be considered for one by the community.
+
+* Single server and embed sites are less competitive, so the score requirements to be considered for star are a lower (14/15 currently).
+
+* Keep in mind that requirements for each criteria, as well as new criteria, will sometimes be added or adjusted if we feel it's needed. 
 
 **Backup**: https://fmhy-grading.pages.dev/
 
