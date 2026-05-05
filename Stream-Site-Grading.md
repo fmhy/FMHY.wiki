@@ -1,4 +1,4 @@
-**What we look for**:
+**What We Look For**:
 1. * Does it have movies, TV, anime, 1080p, and subtitles? Can the quality be adjusted?
 1. * Does it auto-switch through backup sources when first fails?
 1. * Does it automatically go to a shows next episode, and play it without user input?
@@ -13,21 +13,25 @@
 🟡= 1 point
 ❌= 0 points
 
-* Sites in Streaming Sites or Stream Aggregator sections must score 18/18 points in order to be considered for a star. Scoring 18 does not guarantee a star, just the opportunity to be considered for one by the community.
-
-* Single server and embed sites are less competitive, so the score requirements to be considered for star are a lower (14/15 currently).
-
 * Keep in mind that requirements for each criteria, as well as new criteria, will sometimes be added or adjusted if we feel it's needed. 
 
-**Backup**: https://fmhy-grading.pages.dev/
+***
+
+**Star Criteria:** ⭐
+* Sites in main Streaming Sites section must score 18/18 to earn a star. 
+* Stream Aggregators is a more competitive section, so scoring 18/18 here does not guarantee a star, only the opportunity to be considered for one by the community.
+* Single Server and Embed Sites are less competitive, so the score requirements for a star in these sections is lower (14 and 15 currently).
 
 ***
 **Table of Contents**
-
 - [Streaming Sites](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#streaming-sites)
 - [Single Server](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#single-server)
 - [Stream Aggregators](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#stream-aggregators)
 - [Embed Frontends](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#embed-frontends)
+
+***
+**Backup**: https://fmhy-grading.pages.dev/
+***
 
 # Streaming Sites
 
