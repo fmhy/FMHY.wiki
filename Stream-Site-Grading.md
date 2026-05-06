@@ -441,7 +441,7 @@
 
 ***
 ## OnionPlay
-### Score: 9/20
+### Score: 9/18
 1. Has movies, TV, 1080p, but no adjustable quality, anime, or subtitles. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does not have episode auto-next. ❌
