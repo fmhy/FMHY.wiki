@@ -923,6 +923,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## StreamVaults
+### Score: 12/18
+1. Has movies, TV, anime, and 1080p, but no subtitles, or adjustable quality. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI looks nice and feels modern. ✔️
+1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. Has random button + but decent sorting, but is otherwise lacking content discovery options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## GaiaFlix
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
