@@ -884,6 +884,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## TeleV
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does not have episode auto-next on some servers. ❌
+1. Site has nice UI and feels modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Mapple.tv
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1064,19 +1077,6 @@
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Has a good sorting page with network collections / trending, but could use a bit more in terms of discovery. 🟡
 1. Disabling ads on top of site removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## TeleV
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Site has nice UI and feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site has decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
