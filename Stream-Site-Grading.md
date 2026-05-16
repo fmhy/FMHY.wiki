@@ -1076,9 +1076,9 @@
 1. UI is going for a minimal vibe that works well. ✔️
 1. Site does not have watch lists, continue watching or history. ❌
 1. Has collections, good sorting and AI recommendations. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Disabling ads at bottom (scroll past all movies) removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site works well and looks good on mobile. ✔️
-1. Uses a custom player, similar to JW player. ✔️
+1. Site does not have a custom player. ❌
 
 ***
 ## AlienFlix
