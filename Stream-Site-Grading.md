@@ -780,6 +780,19 @@
 1. Site does have custom player. ✔️
 
 ***
+## ZXCSTREAM
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. Site has continue watching, watch lists, and favorites, but you can't sync them across devices. 🟡
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## VidBox
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -803,19 +816,6 @@
 1. Has good sorting, collections, search and mood picker. ✔️
 1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site does not work well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## ZXCSTREAM
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Site has nice UI and feels modern. ✔️
-1. Site has continue watching, watch lists, and favorites, but you can't sync them across devices. 🟡
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
