@@ -236,7 +236,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next. ✔️
 1. Sites UI and player are both good, feel modern. ✔️
-1. The site has lists + history, but no login to sync. 🟡
+1. The site has watchlists + history, but no login to sync. 🟡
 1. Has decent sorting and gives recs based on watched content. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
@@ -280,6 +280,19 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Uses a custom version of JW player. ✔️
+
+***
+## VidPlay
+### Score: 10/18
+1. Has movies, tv, anime, 1080p, and adjustable quality, but no subtitles. 🟡
+1. Relies on torrents so player itself can't fail when using seeded option. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI could be improved. ❌
+1. The site has watchlists + history, but no login to sync. 🟡
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## AZMovies / NOXX
