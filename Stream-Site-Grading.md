@@ -251,7 +251,7 @@
 1. Sites UI is good, looks nice and feels modern. ✔️
 1. The site has watch lists + continue watching, but no login to sync. 🟡
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
@@ -827,7 +827,7 @@
 1. Sites UI is good, feels unique and modern. ✔️
 1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
 1. Has good sorting, collections, search and mood picker. ✔️
-1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site does not work well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
@@ -918,7 +918,7 @@
 1. Very nice UI, search works well, good user settings. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Gives recommendations based on what a user watches. ✔️
-1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
@@ -944,7 +944,7 @@
 1. Sites UI is solid, feels modern and fast. ✔️
 1. Site has continue watching, but no login to sync across devices. 🟡
 1. Site good sorting and mood based recommendations. ✔️
-1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
