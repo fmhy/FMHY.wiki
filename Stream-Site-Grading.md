@@ -39,7 +39,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. UI is solid, feels clean and modern. ✔️
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Has sorting options + watch history based recommendations when you login. ✔️
@@ -52,7 +52,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI feels very modern and unique, one of the best. ✔️
 1. Site has watch lists and continue watching, and you can login to sync them across devices. ✔️
 1. Good sorting, gives recommendations based on watched, and has mood based search. ✔️
@@ -65,7 +65,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed). ✔️
+1. Site does have episode auto-next (non-embed). ✔️
 1. Very unique UI, lots of user-settings, one of the best. ✔️
 1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
 1. It has a recommendations, collections, and an AI. ✔️
@@ -78,7 +78,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. UI is good + feels modern. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has random button + recommendations based on what you watch. ✔️
@@ -104,7 +104,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Site has nice UI and feels modern. ✔️
 1. Site has continue watching / progress and profile history + watch lists, and you can sync them across devices. ✔️
 1. Has AI for recommendations, mood based recs and good sorting. ✔️
@@ -117,7 +117,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed, second player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, second player). ✔️
+1. Site does have episode auto-next (non-embed, second player). ✔️
 1. Sites UI is good, feels modern and unique. ✔️
 1. Site has watch lists, and you can login to sync them across devices. ✔️
 1. Gives recommendations on movie pages + has AI recommendation bot. ✔️
@@ -143,7 +143,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. UI is solid, feels clean and modern, has good settings. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has good sorting options + recommendations based on what you watch. ✔️
@@ -156,7 +156,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI feels very modern and unique, stands out compared to others. ✔️
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Site has keyword sorting, collections, random button, and random trailers / clips. ✔️
@@ -195,7 +195,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed, first player) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, first player). ✔️
+1. Site does have episode auto-next (non-embed, first player). ✔️
 1. Sites UI is nice, feels very modern. ✔️
 1. Site has watch lists, and you can login to sync them across devices. ✔️
 1. Has very good sorting options and AI recommendations. ✔️
@@ -208,7 +208,7 @@
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Its non-embed server has auto-switch built in. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI is good, feels modern, has a lot of nice touches. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Decent sorting options and has built in AI recommendation tool. ✔️
@@ -379,7 +379,7 @@
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI and player are both good, feel modern. ✔️
 1. The site has watch lists but you can't make a free account to use them. ❌
 1. Site has some sorting options, collections and trending lists. ✔️
@@ -537,7 +537,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Very nice UI, search works well, lots of user settings. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Gives recommendations based on what a user watches or lists. ✔️
@@ -602,7 +602,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. UI is very nice, feels very modern and has lots of features. ✔️
 1. Site has watch lists and you can login to sync them across devices. ✔️
 1. Has a solid AI recommendation bot, collections, and good sorting options. ✔️
@@ -615,7 +615,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI is good, feels modern and nice to look at. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has random button + recommendations based on what you watch. ✔️
@@ -628,7 +628,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. UI is good, feels very modern and search shows results as you type. ✔️
 1. Site has bookmarks and watch history, and they can be synced across devices. ✔️
 1. Has a good sorting page with network collections / trending and good search options. ✔️
@@ -667,7 +667,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed, vidlink) sources if they fail. ✔️
-1. Site does have episode auto-next across all servers (non-embed, vidlink). ✔️
+1. Site does have episode auto-next (non-embed, vidlink). ✔️
 1. UI is solid, feels clean and modern. ✔️
 1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Has a good sorting, franchise collections, and AI recommendation bot. ✔️
@@ -680,7 +680,7 @@
 ### Score: 18/18
 * Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 * Auto-switches through all its sources if they fail. ✔️
-* Site does have episode auto-next across all servers. ✔️
+* Site does have episode auto-next. ✔️
 * Sites UI is good, feels modern, smooth and unique. ✔️
 * Site has watch lists, and you can login to sync them across devices. ✔️
 * Has decent sorting, collections, and random button. ✔️
@@ -719,7 +719,7 @@
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Very nice UI, search works well, lots of user settings. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Site has good sorting + random suggestions and editor picks. ✔️
@@ -836,7 +836,7 @@
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Both the sites UI and player are nice and feel modern. ✔️
 1. Has history and watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting options, but more discoverability options would be nice. 🟡
@@ -875,7 +875,7 @@
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI is just a exact clone of p-stream / movie-web. 🟡
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Site is lacking in terms of content discoverability and sorting. ❌
@@ -888,7 +888,7 @@
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. Sites UI is good, feels modern and fast. ✔️
 1. Site has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting, but is otherwise lacking content discovery options. 🟡
@@ -975,6 +975,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## Flixtrz
+### Score: 12/18
+1. * Has movies tv and anime, but no subtitles or adjustable quality. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels unique and modern. ✔️
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but could use more in terms of content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## StreamVaults
 ### Score: 12/18
 1. Has movies, TV, anime, and 1080p, but no subtitles, or adjustable quality. 🟡
@@ -1046,7 +1059,7 @@
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next across all servers. ✔️
+1. Site does have episode auto-next. ✔️
 1. UI is solid, feels clean and modern. ✔️
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
