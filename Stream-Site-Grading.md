@@ -977,7 +977,7 @@
 ***
 ## Flixtrz
 ### Score: 12/18
-1. * Has movies tv and anime, but no subtitles or adjustable quality. 🟡
+1. Has movies tv and anime, but no subtitles or adjustable quality. 🟡
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI is good, feels unique and modern. ✔️
