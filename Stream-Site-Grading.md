@@ -533,7 +533,6 @@
 ***
 # Stream Aggregators
 
-***
 ## Flixer / Hexa
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -935,6 +934,19 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Uses custom version of vidstack player. ✔️
+
+***
+## CineWave
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, but no subtitles or adjustable quality. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next servers. ✔️
+1. Sites UI is solid, feels modern and fast. ✔️
+1. Site has continue watching, but no login to sync across devices. 🟡
+1. Site good sorting and mood based recommendations. ✔️
+1. Sites player has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## Auto Embed
