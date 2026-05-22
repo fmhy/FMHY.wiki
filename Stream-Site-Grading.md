@@ -218,11 +218,11 @@
 
 ***
 ## Movish
-### Score: 17/18
+### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Does auto-switch through sources if one fails. ✔️
 1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feels modern + has good search. ✔️
+1. Sites UI is good but they just use same UI as popcornmovies. 🟡
 1. Has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting and collections. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
