@@ -204,6 +204,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## Coreflix
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. Has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has okay sorting + ai rec bot, and gives recs based on watched content. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Movish
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -213,19 +226,6 @@
 1. Has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting and collections. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Coreflix
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watchlists + history, you can export + import, but no login to sync. 🟡
-1. Site has okay sorting + ai rec bot, but could use a bit more in terms of content discovery options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
