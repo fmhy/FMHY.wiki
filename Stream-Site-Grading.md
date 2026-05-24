@@ -223,7 +223,7 @@
 1. Auto-switches through its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. UI is solid, feels clean and modern. ✔️
-1. The site has watchlists + history, but no login to sync. 🟡
+1. The site has watchlists + history, you can export + import, but no login to sync. 🟡
 1. Site has okay sorting + ai rec bot, but could use a bit more in terms of content discovery options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
