@@ -1027,6 +1027,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## CandleStream
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice, feels modern and unique. ✔️
+1. Site has watch lists + history, you can login to sync them across devices, and has Trakt integration. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. UI and player could fit better on mobile. ❌
+1. Site does have a custom player. ✔️
+
+***
 # Embed Frontends
 
 ## VoidFlix / Flixzy
