@@ -225,7 +225,7 @@
 1. Sites UI is good but they just use same UI as popcornmovies. 🟡
 1. Has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting and collections. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
