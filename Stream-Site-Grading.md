@@ -980,7 +980,7 @@
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through sources if one fails. ✔️
 1. Site does not have episode auto-next. ❌
-1. Sites UI is fine but has room for improvement. 🟡
+1. Sites UI is okay but has room for improvement. 🟡
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Site has decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
@@ -1025,6 +1025,19 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Uses custom version of vidstack player. ✔️
+
+***
+## Chillflix
+### Score: 12/18
+1. Has movies, tv, anime, 1080p, and adjustable quality, but no subtitles. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next, it goes to next ep, but does not auto play. ❌
+1. Sites UI is okay but has room for improvement. 🟡
+1. The site has watch lists, but no login to sync. 🟡
+1. Site has good sorting, but could use a bit more in terms of discovery options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## Nxsha
