@@ -1471,6 +1471,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## WatchOrbit
+### Score: 10/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is nice, feels modern and unique. ✔️
+1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. Has good sorting and custom collections. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
+1. Site does not have a custom player. ❌
+
+***
 ## Warflix
 ### Score: 9/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
