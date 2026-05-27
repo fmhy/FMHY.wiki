@@ -1014,6 +1014,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## All You Can Watch
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, feels modern and unique. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Chillflix
 ### Score: 12/18
 1. Has movies, tv, anime, 1080p, and adjustable quality, but no subtitles. 🟡
