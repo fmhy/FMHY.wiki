@@ -702,19 +702,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## FilmeX
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed, vidlink) sources if they fail. ✔️
-1. Site does have episode auto-next (non-embed, vidlink). ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Has a good sorting, franchise collections, and AI recommendation bot. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (vidlink + works w/ primevid). ✔️
-
-***
 ## dulo.tv
 ### Score: 18/18
 * Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
