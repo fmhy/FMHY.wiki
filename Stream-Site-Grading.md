@@ -61,19 +61,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## XP-Stream
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Very nice UI, search works well, lots of user settings. ✔️
-1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has good sorting + random suggestions and editor picks. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site uses custom version of movie-web player. ✔️
-
-***
 ## Aether
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -85,6 +72,19 @@
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site uses custom version of movie-web player. ✔️
+
+***
+## Rive
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its (non-embed) sources if they fail. ✔️
+1. Site does have episode auto-next (non-embed). ✔️
+1. Very unique UI, lots of user-settings, one of the best. ✔️
+1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
+1. It has a recommendations, collections, and an AI. ✔️
+1. Disabling ads in settings (refresh required), or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does use custom player. ✔️
 
 ***
 ## PopcornMovies
@@ -100,17 +100,17 @@
 1. Uses does have custom player. ✔️
 
 ***
-## Rive
+## XP-Stream
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed) sources if they fail. ✔️
-1. Site does have episode auto-next (non-embed). ✔️
-1. Very unique UI, lots of user-settings, one of the best. ✔️
-1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
-1. It has a recommendations, collections, and an AI. ✔️
-1. Disabling ads in settings (refresh required), or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Very nice UI, search works well, lots of user settings. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has good sorting + random suggestions and editor picks. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does use custom player. ✔️
+1. Site uses custom version of movie-web player. ✔️
 
 ***
 ## 67Movies
