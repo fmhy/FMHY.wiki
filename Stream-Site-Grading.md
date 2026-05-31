@@ -1314,6 +1314,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## WatchFlix
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next. ✔️
+1. Sites UI and player are both good, feel modern. ✔️
+1. The site has watchlists + history, but no login to sync. 🟡
+1. Has decent sorting and gives recs based on watched content. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## MovieBox
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
