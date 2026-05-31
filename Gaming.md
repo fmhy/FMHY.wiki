@@ -672,7 +672,7 @@
 * [KataGo Training](https://katagotraining.org/) – Open-source neural network Go AI
 * [The Interactive Way To Go](https://playgo.to/en) – Interactive beginner tutorial 
 * [Josekipedia](https://www.josekipedia.com/) – Dictionary for corner openings
-* [Waltheri's Go Pattern Search](http://ps.waltheri.net/)** – Pro game pattern search engine
+* [Waltheri's Go Pattern Search](http://ps.waltheri.net/) – Pro game pattern search engine
 * [GoProblems](https://goproblems.com/) – Tactical puzzle database
 * [GoKibitz](https://gokibitz.com/) – Game reviews and community feedback
 * [KGS Go Server](https://www.gokgs.com/) – Classic server / Teaching Community
