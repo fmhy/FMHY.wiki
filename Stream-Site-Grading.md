@@ -20,14 +20,14 @@
 ⭐ **Star Criteria:**
 
 * Sites in both aggregators and multi-server need to score 18/18 to earn the opportunity to be considered for a star by the community.
-* Single server is a less competitive section, so the score requirement for a star here is lower (15/18 currently).
+* Single-server is a less competitive section, so the score requirement for a star here is lower (15/18 currently).
 
 ***
 **Table of Contents**
 
 - [Stream Aggregators](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#stream-aggregators)
 - [Multi-Server](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#multi-server)
-- [Single Server](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#single-server)
+- [Single-Server](https://github.com/fmhy/FMHY/wiki/Stream-Site-Grading#single-server)
 
 ***
 **Backup**: https://fmhy-grading.pages.dev/
@@ -1273,7 +1273,7 @@
 1. Site does not have a custom player. ❌
 
 ***
-# Single Server
+# Single-Server
 
 ## NEPU
 ### Score: 15/18
