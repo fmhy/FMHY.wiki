@@ -1339,19 +1339,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## MovieNestBD
-### Score: 10/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. 3 servers but does not auto-switch if one fails. ❌
-1. Sites UI is alright but has room for improvement. 🟡
-1. Does not have watch lists, history or continue watching. ❌
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## AZMovies / NOXX
 ### Score: 9/18
 1. Has movies, TV (noxx), anime (noxx), 1080p, and subtitles, but no adjustable quality. 🟡
@@ -1427,6 +1414,19 @@
 1. Site has some sorting options, but more content discoverability options would be nice. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well, but doesn't look too great on mobile. 🟡
+1. Site does have a custom player. ✔️
+
+***
+## MovieNestBD
+### Score: 8/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. 3 servers but does not auto-switch if one fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Sites UI is alright but has room for improvement. 🟡
+1. Does not have watch lists, history or continue watching. ❌
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
