@@ -1313,6 +1313,19 @@
 1. Site does use custom version of artplayer. ✔️
 
 ***
+## ApexMovies
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
+1. 3+ sources but does not auto-switch if ones fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, feels modern and unique. ✔️
+1. Site has watch lists and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## CinemaCity
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
