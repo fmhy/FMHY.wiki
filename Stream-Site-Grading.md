@@ -1430,7 +1430,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-## StreamM4u
+## M4uHD
 ### Score: 7/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
