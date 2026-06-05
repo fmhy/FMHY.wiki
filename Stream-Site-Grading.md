@@ -268,19 +268,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Movish
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Does auto-switch to 1 backups if main fails. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good and feels modern. ✔️
-1. Has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting and collections. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## IceFY
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -505,6 +492,19 @@
 
 # Dedicated-Server
 
+## Movish
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. No backup + dead links aren't removed. ❌
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good and feels modern. ✔️
+1. Has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and collections. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## NEPU
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
