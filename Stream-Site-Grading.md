@@ -191,6 +191,19 @@
 1. Site has custom player. ✔️
 
 ***
+## Stigstream
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels modern and fast. ✔️
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and gives recs based on what users watch (on login). ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Vyla
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -239,19 +252,6 @@
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Has decent sorting + collections, and mood based recs. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Stigstream
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels modern and fast. ✔️
-1. Site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting and gives recs based on what users watch (on login). ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
