@@ -20,7 +20,7 @@
 ⭐ **Star Criteria:**
 
 * Sites in both aggregators and multi-server need to score 18/18 to earn the opportunity to be considered for a star by the community.
-* Dedicated-server is a less competitive section, so the score requirement for a star here is lower (10 currently).
+* Dedicated-server is a less competitive section, so the score requirement for a star here is lower (13 currently).
 
 ***
 **Table of Contents**
@@ -613,7 +613,7 @@
 ## Streamo
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. No backup + dead links aren't removed. ❌
+1. Site does auto switch to backups (when logged in). ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI is good and feels unique. ✔️
 1. Has watch lists, and you can login to sync them across devices. ✔️
