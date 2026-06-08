@@ -152,19 +152,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Rive
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its (non-embed) sources if they fail. ✔️
-1. Site does have episode auto-next (non-embed). ✔️
-1. Very unique UI, lots of user-settings, one of the best. ✔️
-1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
-1. It has a recommendations, collections, and an AI. ✔️
-1. Disabling ads in settings (refresh required), or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does use custom player. ✔️
-
-***
 ## Cinegram
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -808,6 +795,7 @@
 
 # Multi-Server
 
+***
 ## 67Movies
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1014,6 +1002,19 @@
 1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site does not work well on mobile. ✔️
 1. Site does have a custom player. ✔️
+
+***
+## Rive
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Very unique UI, lots of user-settings, one of the best. ✔️
+1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
+1. It has a recommendations, collections, and an AI. ✔️
+1. Disabling ads in settings (refresh required), or using non-embed removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does use custom player but its servers are blocked in US. 🟡
 
 ***
 ## CineWave
