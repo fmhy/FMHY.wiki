@@ -113,6 +113,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Poprink
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next servers. ✔️
+1. Site has nice, modern feeling UI. ✔️
+1. Site has watch lists and you can login to sync them across devices. ✔️
+1. Site has good sorting + gives recommendations based on watched content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## bCine
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -212,19 +225,6 @@
 1. UI is solid, feels clean and unique, has good settings. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Site has decent sorting + AI recs on search (far right of engine). ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Poprink
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next servers. ✔️
-1. Site has nice, modern feeling UI. ✔️
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Site has good sorting + gives recommendations based on watched content. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
