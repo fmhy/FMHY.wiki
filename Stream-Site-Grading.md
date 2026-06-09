@@ -545,19 +545,6 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
-## Streamo
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, and subtitles but no adjustable quality. 🟡
-1. Site does auto switch to backups (when logged in). ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good and feels unique. ✔️
-1. Has watch lists, and you can login to sync them across devices. ✔️
-1. Site gives recs based on what you watch, has decent sorting and collections. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## NEPU
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
@@ -1103,6 +1090,19 @@
 1. The site has watch lists + continue watching, and has login to sync. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Streamo
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, and subtitles but no adjustable quality. 🟡
+1. Site does auto switch to backups (when logged in). ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good and feels unique. ✔️
+1. Has watch lists, and you can login to sync them across devices. ✔️
+1. Site gives recs based on what you watch, has decent sorting and collections. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
