@@ -532,6 +532,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Streamo
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Site does auto switch to backups (when logged in). ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good and feels unique. ✔️
+1. Has watch lists, and you can login to sync them across devices. ✔️
+1. Site gives recs based on what you watch, has decent sorting and collections. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## EE3
 ### Score: 15/18
 1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
@@ -606,19 +619,6 @@
 1. Site has watch lists and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Streamo
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Site does auto switch to backups (when logged in). ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good and feels unique. ✔️
-1. Has watch lists, and you can login to sync them across devices. ✔️
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
