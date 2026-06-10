@@ -4,7 +4,7 @@
 1. * Does it automatically go to a shows next episode, and play it without user input?
 1. * How are the site's UI, player and search? What sort of user settings does it have?
 1. * Does it have watch lists, history or continue watching? Can you sync lists across devices?
-1. * Any discovery tools? Examples: recs based on watched content, collections, sorting, mood based, etc?
+1. * Any discovery tools? Examples: recs based on watched content, collections, random button, sorting, mood based, etc?
 1. * Are new tab/window popups on the site non-existent, slightly irritating, or almost constant?
 1. * How is the sites mobile optimization? Does it look good and work well?
 1. * Does it have a custom player (built from ground up, or highly customized ver of another player) or no custom player?
@@ -545,6 +545,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## ApexMovies
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
+1. Switches to 1 backup but dead links aren't removed. 🟡
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels modern and unique. ✔️
+1. Site has watch lists and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## NEPU
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
@@ -607,19 +620,6 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## ApexMovies
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
-1. 3+ sources but does not auto-switch if ones fails. ❌
-1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels modern and unique. ✔️
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
