@@ -990,19 +990,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## FireFlix
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next servers. ✔️
-1. Sites UI is good, feels modern and clean. ✔️
-1. Site has bookmarks + continue watching, but no login to sync across devices. ✔️
-1. Site gives recs based on watch history, mood based, collections and decent sorting. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## 1Shows
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1053,6 +1040,19 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Sites does have a custom player. ✔️
+
+***
+## FireFlix
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next servers. ✔️
+1. Sites UI is good, feels modern and clean. ✔️
+1. Site has bookmarks + continue watching, but no login to sync across devices. 🟡
+1. Site gives recs based on watch history, mood based, collections and decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## VidBox
@@ -1508,6 +1508,19 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Uses a custom version of JW player. ✔️
+
+***
+## Zynema
+### Score: 10/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Site has nice UI and feels unique. ✔️
+1. * Does it have watch lists + history, but no login to sync. 🟡
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
 
 ***
 ## StreameX
