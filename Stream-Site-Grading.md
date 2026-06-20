@@ -649,19 +649,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Stremax
-### Score: 11/18
-1. Has movies, TV, anime, subtitles and adjustable quality, but no 1080p. 🟡
-1. Player does have backups but they don't remove broken links. 🟡
-1. Site does not have episode auto-next. ❌
-1. Sites UI is okay but does have room to improve. 🟡
-1. Has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Gives recs based on what a users watches, but could use better sorting. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
 ## RidoMovies
 ### Score: 10/18
 1. Has movies, TV, and subtitles, but no anime, 1080p or adjustable quality. 🟡
@@ -672,6 +659,19 @@
 1. Site has some sorting options, but more content discoverability options would be nice. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Stremax
+### Score: 9/18
+1. Has movies, TV, anime, subtitles and adjustable quality, but no 1080p. 🟡
+1. Player does have backups but they don't remove broken links. 🟡
+1. Site does not have episode auto-next. ❌
+1. Sites UI is okay but does have room to improve. 🟡
+1. Has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Gives recs based on what a users watches, but could use better sorting. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Player UI works fine but some pages could fit better on mobile. 🟡
 1. Site does have a custom player. ✔️
 
 ***
