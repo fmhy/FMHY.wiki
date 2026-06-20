@@ -1367,6 +1367,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## SMovies
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is good and feels modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but whole page dedicated to user recommendations. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## WatchFreeStreams
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality, or subtitles. 🟡
