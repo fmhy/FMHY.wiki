@@ -503,6 +503,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## Nxsha
+### Score: 12/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Nice UI, search works well,and feels modern. ✔️
+1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Vegeta TV
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
@@ -525,19 +538,6 @@
 1. The site has watchlists + history, but no login to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Nxsha
-### Score: 10/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Nice UI, search works well,and feels modern. ✔️
-1. The site has watch lists + continue watching, but no login to sync. 🟡
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
