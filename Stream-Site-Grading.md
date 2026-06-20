@@ -1516,7 +1516,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Site has nice UI and feels unique. ✔️
-1. * Does it have watch lists + history, but no login to sync. 🟡
+1. Has watch lists + history, but no login to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
