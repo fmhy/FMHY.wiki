@@ -1484,6 +1484,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## FRAME
+### Score: 11/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is nice, feels unique and modern. ✔️
+1. Site has bookmarks + continue watching, but no login to sync across devices. 🟡
+1. Has random button + mood based recs, but could use better sorting. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## KaitoVault
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
