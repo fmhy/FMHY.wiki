@@ -347,7 +347,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Chillflix.lol / Filmex
+## Chillflix.lol
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through its sources if they fail. ✔️
