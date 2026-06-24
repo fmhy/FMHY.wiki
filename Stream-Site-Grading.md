@@ -308,6 +308,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Movish
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good and feels modern. ✔️
+1. Has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and collections. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Chillflix.lol
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -610,19 +623,6 @@
 
 # Dedicated-Server
 
-## Movish
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. No backup + dead links aren't removed. ❌
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good and feels modern. ✔️
-1. Has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting and collections. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## EE3
 ### Score: 15/18
 1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
