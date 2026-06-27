@@ -497,7 +497,7 @@
 1. Some of its players have auto-next. 🟡
 1. Site UI is solid and feels modern. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has good sorting, a unique discover page and and a AI rec bot. ✔️
+1. Has good sorting, a unique discover page and an AI rec bot. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
