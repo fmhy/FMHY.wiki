@@ -490,6 +490,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Moovie
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail on movies, but TV/Anime use different player. 🟡
+1. Some of its players have auto-next. 🟡
+1. Site UI is solid and feels modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has good sorting, a unique discover page and and a AI rec bot. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Screenscape
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
@@ -551,19 +564,6 @@
 1. Site has watch lists and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Moovie
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail on movies, but TV/Anime use different player. 🟡
-1. Some of its players have auto-next. 🟡
-1. Site UI is solid and feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
