@@ -753,19 +753,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Stremax
-### Score: 9/18
-1. Has movies, TV, anime, subtitles and adjustable quality, but no 1080p. 🟡
-1. Player does have backups but they don't remove broken links. 🟡
-1. Site does not have episode auto-next. ❌
-1. Sites UI is okay but does have room to improve. 🟡
-1. Has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Gives recs based on what a users watches, but could use better sorting. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
 ## AZMovies / NOXX
 ### Score: 9/18
 1. Has movies, TV (noxx), anime (noxx), 1080p, and subtitles, but no adjustable quality. 🟡
