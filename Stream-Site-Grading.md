@@ -503,6 +503,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## CinePro
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good and feels modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but whole page dedicated to user recommendations. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Surface Stream
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1415,19 +1428,6 @@
 1. It has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting + a random movie button, but could maybe use a bit more in terms of content discovery options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## SMovies
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good and feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting but whole page dedicated to user recommendations. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
