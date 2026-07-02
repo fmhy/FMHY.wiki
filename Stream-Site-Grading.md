@@ -542,6 +542,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## OpStream
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Does not auto-switch if one source fails. ❌
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels modern and unique. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Site has mood based recs, but could use more discovery options + better sorting. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Surface Stream
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
