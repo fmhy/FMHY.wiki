@@ -805,7 +805,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-## StreamingUnity
+## Streaming Unity
 ### Score: 11/18
 1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
