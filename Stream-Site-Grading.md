@@ -792,6 +792,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Streaming Unity
+### Score: 12/18
+1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. Site has very nice UI, feel unique and modern. ✔️
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## CinemaCity
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -802,19 +815,6 @@
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks okay but player doesn't really work well on mobile. ❌
-1. Site does have a custom player. ✔️
-
-***
-## Streaming Unity
-### Score: 11/18
-1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Site has very nice UI, feel unique and modern. ✔️
-1. Site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Player UI works fine but some pages could fit better on mobile. 🟡
 1. Site does have a custom player. ✔️
 
 ***
