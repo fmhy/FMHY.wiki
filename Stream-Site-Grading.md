@@ -1395,19 +1395,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## TeleV
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does not have episode auto-next on some servers. ❌
-1. Site has nice UI and feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site has decent filtering and collections, but could use a bit more in terms of discovery options. 🟡
-1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Cine
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
