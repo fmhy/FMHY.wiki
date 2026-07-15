@@ -438,6 +438,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## MovieBite
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Has decent sorting + collections, and mood based recs. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Nextbox
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, subtitles, and adjustable quality. ✔️
@@ -486,19 +499,6 @@
 1. Has watch lists and history, and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## MovieBite
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Has decent sorting + collections, and mood based recs. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
