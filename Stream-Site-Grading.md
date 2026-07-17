@@ -113,19 +113,6 @@
 1. Customized hybrid Artplayer + Fast Stream client, and a custom 4K player on some streams. ✔️
 
 ***
-## Coreflix
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. Has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has okay sorting + ai rec bot, and gives recs based on watched content. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## FlickyStream
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -135,6 +122,19 @@
 1. Site has watch lists, and you can login to sync them across devices. ✔️
 1. Gives recommendations on movie pages + has AI recommendation bot. ✔️
 1. Disabling ads in login > settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Coreflix
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. Has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has okay sorting + ai rec bot, and gives recs based on watched content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
