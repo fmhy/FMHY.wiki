@@ -587,7 +587,7 @@
 1. Site does have episode auto-next. ✔️
 1. Site has nice UI and feels modern. ✔️
 1. Site has watch lists, and you can sync them across devices. ✔️
-1. Site gives similar recs on each page, but could use more in terms of content discoverability and sorting. 🟡
+1. Site recs based on what you watch, but could use more in terms of content discoverability and sorting. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
