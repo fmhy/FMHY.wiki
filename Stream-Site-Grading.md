@@ -593,6 +593,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## NOVA
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Has a nice unique UI, feels modern. ✔️
+1. Site has favorites, but you can't sync them across devices. 🟡
+1. Gives recs on what you watch, but could use better sorting options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Netplay
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
