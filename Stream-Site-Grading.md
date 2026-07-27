@@ -515,6 +515,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Moonflix
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. Site has watch lists, and you can sync them across devices. ✔️
+1. Site recs based on what you watch, but could use more in terms of content discoverability and sorting. 🟡
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Cinema.BZ
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, subtitles, and adjustable quality. ✔️
@@ -577,19 +590,6 @@
 1. Has random button + decent sorting, but is otherwise lacking content discovery options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Moonflix
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Site has nice UI and feels modern. ✔️
-1. Site has watch lists, and you can sync them across devices. ✔️
-1. Site recs based on what you watch, but could use more in terms of content discoverability and sorting. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
