@@ -765,6 +765,19 @@
 
 # Dedicated-Server
 
+## Moonflix
+### Score: 16/18
+1.Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Player does not check backup source if one fails. ❌
+1. Site does have episode auto-next. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. Site has watch lists, and you can sync them across devices. ✔️
+1. Site gives similar recs on each page and franchise collections. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## EE3
 ### Score: 15/18
 1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
@@ -788,19 +801,6 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Moonflix
-### Score: 15/18
-1.Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Player does not check backup source if one fails. ❌
-1. Site does have episode auto-next. ✔️
-1. Site has nice UI and feels modern. ✔️
-1. Site has watch lists, and you can sync them across devices. ✔️
-1. Site gives similar recs on each page, but could use more in terms of content discoverability and sorting. 🟡
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
