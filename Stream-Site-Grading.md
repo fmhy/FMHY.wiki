@@ -791,6 +791,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Moonflix
+### Score: 15/18
+1.Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Player does not check backup source if one fails. ❌
+1. Site does have episode auto-next. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. Site has watch lists, and you can sync them across devices. ✔️
+1. Site gives similar recs on each page, but could use more in terms of content discoverability and sorting. 🟡
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## NEPU
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
@@ -814,19 +827,6 @@
 1. Has decent sorting and gives recs based on watched content. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Moonflix
-### Score: 14/18
-1.Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Player does not check backup source if one fails. ❌
-1. Site does have episode auto-next on some servers. 🟡
-1. Site has nice UI and feels modern. ✔️
-1. Site has watch lists, and you can sync them across devices. ✔️
-1. Site gives similar recs on each page, but could use more in terms of content discoverability and sorting. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
