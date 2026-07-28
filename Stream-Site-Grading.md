@@ -203,7 +203,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-## cinrift
+## 7Movies
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
