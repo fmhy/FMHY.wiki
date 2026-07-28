@@ -411,6 +411,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## OpStream
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels modern and unique. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Site has mood based recs, but could use more discovery options + better sorting. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## CineBolt
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -472,19 +485,6 @@
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Has nice collections + gives similar recs based on watched content. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## OpStream
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels modern and unique. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Site has mood based recs, but could use more discovery options + better sorting. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
