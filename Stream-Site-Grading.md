@@ -619,19 +619,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## XYRA
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Has nice UI, feels modern and unique. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site does not work on mobile. ❌
-1. Site does have a custom player. ✔️
-
-***
 ## Screenscape
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
