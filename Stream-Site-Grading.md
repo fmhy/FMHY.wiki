@@ -1392,6 +1392,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## MovieFY
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, but no subtitles or adjustable quality. 🟡
+1. Site does auto-switch through server if one fails. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels clean. ✔️
+1. The site has watch lists, and you can login to sync. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## LunaStream
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1611,19 +1624,6 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
-
-***
-## MovieFY
-### Score: 11/18
-1. Has movies, TV, anime, 1080p, but no subtitles or adjustable quality. 🟡
-1. Site does auto-switch through server if one fails. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is nice and feels clean. ✔️
-1. The site has watch lists, but no login to sync. 🟡
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
 
 ***
 ## M-Zone
