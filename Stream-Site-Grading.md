@@ -1845,3 +1845,16 @@
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
+
+***
+## MovieFY
+### Score: 7/18
+1. Has movies, TV, anime, 1080p, but no subtitles or adjustable quality. 🟡
+1. Does not auto-switch if one server fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Sites UI is okay but its very minimal and could be improved. 🟡
+1. Site does not have watch lists, continue watching or history. ❌
+1. Site is lacking in terms of content discoverability and sorting. ❌
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
