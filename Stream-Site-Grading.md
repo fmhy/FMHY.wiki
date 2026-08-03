@@ -457,7 +457,7 @@
 1. Site does have episode auto-next. ✔️
 1. Site has nice UI and feels modern. ✔️
 1. Site has watch lists, and you can sync them across devices. ✔️
-1. Site gives similar recs on each page and franchise collections. ✔️
+1. Site gives similar recs on each page, has a AI rec bot, and franchise collections. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
