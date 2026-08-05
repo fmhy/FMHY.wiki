@@ -960,6 +960,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Filmo
+### Score: 10/18
+1. Has movies, but no TV, anime, subtitles, 1080p, or adjustable quality. ❌
+1. They remove broken links, so no server switching needed. ✔️
+1. Site has movies only so it doesn't need episode auto-next. 🟡
+1. Sites UI is good, feels modern and clean. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## AZMovies / NOXX
 ### Score: 9/18
 1. Has movies, TV (noxx), anime (noxx), 1080p, and subtitles, but no adjustable quality. 🟡
