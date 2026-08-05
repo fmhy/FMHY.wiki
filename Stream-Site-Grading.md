@@ -963,7 +963,7 @@
 ## Filmo
 ### Score: 10/18
 1. Has movies, but no TV, anime, subtitles, 1080p, or adjustable quality. ❌
-1. They remove broken links, so no server switching needed. ✔️
+1. They fix/remove broken links, so no server switching needed. ✔️
 1. Site has movies only so it doesn't need episode auto-next. 🟡
 1. Sites UI is good, feels modern and clean. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
