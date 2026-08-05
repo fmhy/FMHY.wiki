@@ -346,6 +346,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Cinemove
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels modern. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Gives recs based on what you watch, has a random button + decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Overlook 
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -489,19 +502,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Cinemove
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is nice and feels modern. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Has random button + decent sorting, but is otherwise lacking content discovery options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## ZXCSTREAM
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -627,6 +627,19 @@
 1. Has a nice unique UI, feels modern. ✔️
 1. Site has watchlist, but you can't sync them across devices. 🟡
 1. Gives recs on what you watch, but could use better sorting options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Fly Stream
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. Site has continue watching + watch lists, and you can sync them across devices via code. ✔️
+1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
