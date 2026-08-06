@@ -632,6 +632,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Vivarium
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Both the sites UI and player are nice and feel modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has decent sorting, but is otherwise lacking in terms of content discoverability. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Netplay
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -667,19 +680,6 @@
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has decent sorting + a random button, but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Vivarium
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Both the sites UI and player are nice and feel modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
