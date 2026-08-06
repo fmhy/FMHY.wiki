@@ -450,6 +450,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Vivarium
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Both the sites UI and player are nice and feel modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has good sorting and recs based on what you watch. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Moonflix
 ### Score: 18/18
 1.Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -627,19 +640,6 @@
 1. UI is solid, feels clean and modern. ✔️
 1. Site has continue watching + watch lists, and you can sync them across devices via code. ✔️
 1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Vivarium
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Both the sites UI and player are nice and feel modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site has decent sorting, but is otherwise lacking in terms of content discoverability. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
