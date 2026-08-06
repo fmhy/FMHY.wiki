@@ -3,7 +3,7 @@
 1. * Does it auto-switch through backup sources when first fails?
 1. * Does it automatically go to a shows next episode, and play it without user input?
 1. * How are the site's UI, player and search? What sort of user settings does it have?
-1. * Does it have watch lists, history or continue watching? Can you sync lists across devices?
+1. * Does it have watch lists, history or continue watching? Can you sync lists across devices (login or code sync)?
 1. * Any discovery tools? Examples: recs based on watched content, collections, random button, sorting, mood based, etc?
 1. * Are new tab/window popups on the site non-existent, slightly irritating, or almost constant?
 1. * How is the sites mobile optimization? Does it look good and work well?
@@ -1857,6 +1857,19 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
+## Meowly
+### Score: 10/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI feels modern and clean.  ✔️
+1. Site has watch lists + continue watching, but no login to sync across devices. 🟡
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Player UI works fine but some pages could fit better on mobile. 🟡
 1. Site does not have a custom player. ❌
 
 ***
