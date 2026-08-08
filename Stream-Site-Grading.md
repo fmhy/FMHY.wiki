@@ -895,19 +895,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## CineStream
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is okay but has room to improve. 🟡
-1. Has watch lists + history, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Streaming Unity
 ### Score: 12/18
 1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
