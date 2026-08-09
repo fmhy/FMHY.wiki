@@ -320,6 +320,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## VidPlay
+### Score: 18/18
+1. Has movies, tv, anime, 1080p, adjustable quality and subtitles. ✔️
+1. Relies on torrents so player itself can't fail when using seeded option. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels modern. ✔️
+1. The site has watchlists + history, and you can login to sync. ✔️
+1. Has decent sorting and good franchise collections. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## MovieBite
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -433,19 +446,6 @@
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Has decent sorting and gives similar recs under each piece of content. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## VidPlay
-### Score: 18/18
-1. Has movies, tv, anime, 1080p, adjustable quality and subtitles. ✔️
-1. Relies on torrents so player itself can't fail when using seeded option. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is nice and feels modern. ✔️
-1. The site has watchlists + history, and you can login to sync. ✔️
-1. Has decent sorting and good franchise collections. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
