@@ -593,19 +593,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## AniCine
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is nice and feels modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Has random button + decent sorting, and collections. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Nextbox
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, subtitles, and adjustable quality. ✔️
@@ -1221,6 +1208,19 @@
 1. Disabling ads with button removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player (first). ✔️
+
+***
+## AniCine
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Has random button + decent sorting, and collections. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## ZetMoon
