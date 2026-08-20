@@ -840,19 +840,6 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
-## Zencine
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists and you can login to sync them across devices. ✔️
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
 ## Nxsha
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1350,6 +1337,19 @@
 1. Decent sorting options, collections and built in mood based recommendation tool. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Zencine
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists and you can login to sync them across devices. ✔️
+1. Site has decent recs under each thing watched. 🟡
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Player UI works fine but some pages could fit better on mobile. 🟡
 1. Site does have a custom player. ✔️
 
 ***
