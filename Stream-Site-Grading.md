@@ -268,6 +268,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Vuflix
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is very nice, feels modern and unique. ✔️
+1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. Gives recs based on what a users watches + has decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## OpStream
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -355,19 +368,6 @@
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Has decent sorting + collections, and mood based recs. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Vuflix
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is very nice, feels modern and unique. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Gives recs based on what a users watches + has decent sorting. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
