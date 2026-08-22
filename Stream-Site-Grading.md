@@ -1678,19 +1678,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## WatchFreeStreams
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, but no adjustable quality, or subtitles. 🟡
-1. Does not auto-switch if one server fails. ❌
-1. Site does not have episode auto-next. ❌
-1. Site has nice UI and feels modern. ✔️
-1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
-1. Has decent sorting and gives recs based on watched content. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## FLNK
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
