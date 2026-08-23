@@ -1574,17 +1574,17 @@
 1. Site does have a custom player. ✔️
 
 ***
-### Cine
+## ZFlix
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. It only tries 1 backup server if main fails. 🟡
+1. Its non-embed server has auto-switch built in. ✔️
 1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels clean and modern. ✔️
-1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
+1. Sites UI is good, feels modern, has a lot of nice touches. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom player. ✔️
+1. Player UI works fine but some pages could fit better on mobile. 🟡
+1. Site does have a custom player (first). ✔️
 
 ***
 ## Flicker
