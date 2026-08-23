@@ -1210,32 +1210,6 @@
 1. Site does have a custom player (first / third player). ✔️
 
 ***
-## 7Movies
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is nice and feels modern. ✔️
-1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Site has good sorting and collection pages. ✔️
-1. Disabling ads with button removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (first). ✔️
-
-***
-## AuroraScreen
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its custom player sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels unique and modern. ✔️
-1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
-1. Has good sorting, collections, search and mood picker. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site does not work well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## AniCine
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1247,6 +1221,19 @@
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
+
+***
+## 7Movies
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels modern. ✔️
+1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
+1. Site has good sorting and collection pages. ✔️
+1. Disabling ads with button removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player (first). ✔️
 
 ***
 ## ZetMoon
@@ -1299,6 +1286,19 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Customized version of artplayer.js. ✔️
+
+***
+## AuroraScreen
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its custom player sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels unique and modern. ✔️
+1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
+1. Has good sorting, collections, search and mood picker. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site does not work well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## FireFlix
