@@ -1717,19 +1717,6 @@
 1. Site does not have a custom player. ❌
 
 ***
-## M-Zone
-### Score: 11/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does not have episode auto-next. ❌
-1. UI is nice is decent has room for improvement. 🟡
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Has mood based recommendations and AI search tool, but could use better sorting. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## CinebyTV
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
