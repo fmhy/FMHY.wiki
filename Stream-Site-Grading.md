@@ -476,6 +476,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Way2Movies
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch later + history, and you can export them across devices. ✔️
+1. Has collections / trending + mood based recs. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## All You Can Watch
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1610,19 +1623,6 @@
 1. Good sorting + gives recommendations based on watched. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
-1. Site does not have a custom player. ❌
-
-***
-## Way2Movies
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch later + history, and you can export them across devices. ✔️
-1. Has collections / trending, but could use a bit more in terms of discovery. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
 ***
