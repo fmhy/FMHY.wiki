@@ -554,7 +554,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Reelflix / Coreflix
+## Reelix / Coreflix
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through its sources if they fail. ✔️
