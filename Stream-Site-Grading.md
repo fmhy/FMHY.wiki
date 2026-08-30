@@ -973,6 +973,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## arc018 
+### Score: 11/18
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is alright but has room for improvement. 🟡
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## RidoMovies
 ### Score: 10/18
 1. Has movies, TV, and subtitles, but no anime, 1080p or adjustable quality. 🟡
