@@ -723,6 +723,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Nippleflix
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists, but no login to sync. 🟡
+1. Has decent sorting + recs under things watched. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Netplay
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1479,19 +1492,6 @@
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Site has collections + franchises, good sorting and recs based on watched content. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## Redflix
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feels modern. ✔️
-1. The site has watch lists, but they can be synced across devices. ✔️
-1. Site has good sorting + gives recommendations on homepage based on watched content. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
