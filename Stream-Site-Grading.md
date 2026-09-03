@@ -33,6 +33,7 @@
 **Backup**: https://fmhy-grading.pages.dev/
 ***
 # Stream Aggregators
+***
 
 ## Rive
 ### Score: 18/18
@@ -1559,6 +1560,19 @@
 1. Disabling ads on top of site removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
+
+***
+## StreamAggregator
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Many sources but does not auto-switch if ones fails. ❌
+1. Site does not have episode auto-next. ❌
+1. UI is alright but has room for improvement. 🟡
+1. It has watch lists and you can login to sync them across devices. ✔️
+1. Site has recs below content + decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## CandleStream
