@@ -7,7 +7,7 @@
 1. * Any discovery tools? Examples: recs based on watched content, collections, random button, sorting, mood based, etc?
 1. * Are redirect ads (like forced new tab/windows) non-existent, slightly irritating, or almost constant?
 1. * How is the sites mobile optimization? Does it look good and work well?
-1. * Does it have a custom player (built from ground up, or highly customized ver of another player) or no custom player?
+1. * Does it have a custom player (built from ground up, or highly customized version of another player) or no custom player?
 
 ✔️= 2 points
 🟡= 1 point
@@ -782,6 +782,19 @@
 1. Site does have episode auto-next. ✔️
 1. Has a nice UI, feels well done + modern. ✔️
 1. It has watch lists and you can login to sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## PopcornTime
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI feels nice and minimal. ✔️
+1. It has watch lists and continue watching, and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
