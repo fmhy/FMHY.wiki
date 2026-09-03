@@ -898,7 +898,7 @@
 ***
 ## EE3
 ### Score: 15/18
-1. Has movies, 1080p, and subtitles, but no adjustable quality, TV, or anime. 🟡
+1. Has movies, 1080p, subtitles, adjustable quality, but no TV, or anime. 🟡
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site has movies only so it doesn't need episode auto-next. 🟡
 1. Site has nice UI and feels modern. ✔️
