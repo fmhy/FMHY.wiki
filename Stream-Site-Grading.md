@@ -632,6 +632,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Nippleflix
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists, but no login/codes to sync. 🟡
+1. Has decent sorting + recs under things watched. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## SmashyStream
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -651,7 +664,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI is nice, feels modern and unique. ✔️
-1. The site has watch lists, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Site has good sorting and collections. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
@@ -720,19 +733,6 @@
 1. Gives recs based on what you watch, has nice sorting, and collections. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
-## Nippleflix
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists, but no login to sync. 🟡
-1. Has decent sorting + recs under things watched. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
@@ -846,7 +846,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. UI is alright but has room for improvement. 🟡
-1. The site has watch lists, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
@@ -859,7 +859,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does not have episode auto-next. ❌
 1. Sites UI looks nice and feels modern. ✔️
-1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Has random button + decent sorting, but is otherwise lacking content discovery options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
@@ -885,7 +885,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does not have episode auto-next. ❌
 1. Nice UI, search works well,and feels modern. ✔️
-1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
@@ -992,7 +992,7 @@
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI has lots of room for improvement. ❌
-1. Site has watchlist, but no login to sync across devices. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
@@ -1723,7 +1723,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI is good, feels unique and modern. ✔️
-1. Site has favorites, but no login to sync across devices. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Has decent sorting + recs below content. ✔️
 1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
@@ -1866,7 +1866,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI is good and feels modern. ✔️
-1. The site has watch later + history, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
@@ -1879,7 +1879,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI is nice, feels modern and unique. ✔️
-1. The site has watch lists + continue watching, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Has good sorting and custom collections. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
@@ -1905,7 +1905,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI is alright but has room for improving.  🟡
-1. Site does have a watch lists + continue watching, but it has no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Site has good sorting features, but could use a bit more in terms of discovery options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
@@ -1931,7 +1931,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI feels modern and clean.  ✔️
-1. Site has watch lists + continue watching, but no login to sync across devices. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Player UI works fine but some pages could fit better on mobile. 🟡
@@ -1983,7 +1983,7 @@
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI is alright but has room for improvement. 🟡
-1. The site has watch later + history, but no login to sync. 🟡
+1. The site has watch lists, but no login/codes to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
