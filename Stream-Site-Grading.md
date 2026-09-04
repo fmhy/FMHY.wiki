@@ -921,6 +921,19 @@
 
 # Dedicated-Server
 
+## Boomflix
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels nice and minimal. ✔️
+1. The site has history, and you can login to sync across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## NEPU
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
@@ -993,19 +1006,6 @@
 1. Site does not have episode auto-next. ❌
 1. Sites UI is alright but has room for improvement. 🟡
 1. Site has watch lists + continue watching, and you can sync them across devices. ✔️
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Boomflix
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI has lots of room for improvement. ❌
-1. The site has watch lists, but no login/codes to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
