@@ -935,7 +935,7 @@
 
 ***
 ## Atlantic
-### Score: 17/18
+### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
 1. Site does have episode auto-next. ✔️
