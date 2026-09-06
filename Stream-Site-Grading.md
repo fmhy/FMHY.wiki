@@ -450,6 +450,19 @@
 1. Site does have a custom player (vidfast). ✔️
 
 ***
+## Willow
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels very modern and search shows results as you type. ✔️
+1. Site has bookmarks and watch history, and they can be synced across devices. ✔️
+1. Has a good sorting page with network collections / trending and good search options. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## HiveX
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -589,19 +602,6 @@
 1. The site has watch lists and you can sync them across devices via code. ✔️
 1. Has decent sorting + recs on each page. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Willow
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels very modern and search shows results as you type. ✔️
-1. Site has bookmarks and watch history, and they can be synced across devices. ✔️
-1. Has a good sorting page with network collections / trending and good search options. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
