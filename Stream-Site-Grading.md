@@ -474,6 +474,18 @@
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
+***
+## CinemaOS
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is very nice, feels very modern and has lots of features. ✔️
+1. Site has watch lists and you can login to sync them across devices. ✔️
+1. Has a solid AI recommendation bot, collections, and good sorting options. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
 
 ***
 ## Overlook 
@@ -1325,19 +1337,6 @@
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Uses custom version of vidstack player. ✔️
-
-***
-## CinemaOS
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is very nice, feels very modern and has lots of features. ✔️
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Has a solid AI recommendation bot, collections, and good sorting options. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player (first / third player). ✔️
 
 ***
 ## AniCine
