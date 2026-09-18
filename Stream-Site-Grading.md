@@ -632,6 +632,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Nippleflix
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists and you can login to sync. ✔️
+1. Has decent sorting + recs under things watched. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## All You Can Watch
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -690,22 +703,9 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI is solid + feels modern. ✔️
-1. The site has watch lists + continue watching,and you can login to sync. ✔️
+1. The site has watch lists + continue watching, and you can login to sync. ✔️
 1. Has good sorting, recs below content, and recs based on what you've watched. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Nippleflix
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists, but no login/code/3rd party to sync. 🟡
-1. Has decent sorting + recs under things watched. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
