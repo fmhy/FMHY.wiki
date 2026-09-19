@@ -593,6 +593,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Bingr
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Site does have auto-switch built in. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels modern and unique. ✔️
+1. Has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting and recs under content you're on. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## BingeBang
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, subtitles, and adjustable quality. ✔️
@@ -732,19 +745,6 @@
 1. Has watch lists and history, and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Bingr
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Player does backup to one alt, but they don't remove broken links. 🟡
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels modern and unique. ✔️
-1. Has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
