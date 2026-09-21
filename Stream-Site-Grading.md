@@ -879,6 +879,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## koddo
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, feels clean and modern. ✔️
+1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Surface Stream
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1636,19 +1649,6 @@
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
-## Cine
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. It only tries 1 backup server if main fails. 🟡
-1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels clean and modern. ✔️
-1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
