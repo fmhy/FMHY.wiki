@@ -478,7 +478,7 @@
 ***
 ## Moonflix
 ### Score: 18/18
-1.Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Site has nice UI and feels modern. ✔️
@@ -492,7 +492,7 @@
 ## VaultPlayer
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI is alright but has room for improvement. ✔️
 1. Site has watch lists + continue watching, and you can sync them across devices. ✔️
