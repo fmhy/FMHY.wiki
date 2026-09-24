@@ -1471,7 +1471,7 @@
 
 ***
 ## CineStream
-Score: 15/18
+### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
