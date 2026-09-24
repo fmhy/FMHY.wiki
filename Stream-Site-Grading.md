@@ -398,19 +398,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Zenox
-## Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels modern and nice to look at. ✔️
-1. Site has watch list support via Simkl/Trakt/MAL/Anilist sync. ✔️
-1. Has decent sorting, recs based on what you watch, and recs below content. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site has custom player. ✔️
-
-***
 ## Vuflix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
