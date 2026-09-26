@@ -827,6 +827,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Toflix
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has recs under content you're on but could use better sorting options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Netplay
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -952,19 +965,6 @@
 1. Sites UI looks nice and feels modern. ✔️
 1. The site has watch lists, but no login/code/3rd party to sync. 🟡
 1. Has random button + decent sorting, but is otherwise lacking content discovery options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Toflix
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site has recs under content you're on but could use better sorting options. 🟡
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
