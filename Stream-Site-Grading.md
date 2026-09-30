@@ -463,6 +463,19 @@
 1. Uses custom version of vidstack player. ✔️
 
 ***
+## dulo
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Site has very nice UI, feel clean and modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Good sorting, recs on content you're on, and based on what you watch. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Nippleflix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -733,19 +746,6 @@
 1. Has good sorting + recs on content you're currently on. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## dulo
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Site has very nice UI, feel clean and modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Good sorting, recs on content you're on, and based on what you watch. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Player UI works fine but some pages could fit better on mobile. 🟡
 1. Site does have a custom player. ✔️
 
 ***
