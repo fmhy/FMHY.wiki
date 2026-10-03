@@ -788,19 +788,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Watchott
-## Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is solid + feels modern. ✔️
-1. The site has watch lists + continue watching, and you can login to sync. ✔️
-1. Has good sorting, recs below content, and recs based on what you've watched. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Mapple
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -931,19 +918,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## koddo
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels clean and modern. ✔️
-1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Surface Stream
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -970,32 +944,6 @@
 1. Site has custom player. ✔️
 
 ***
-## Apexmovies
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, but no subtitles. 🟡
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels modern and unique. ✔️
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Avero TV
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is alright but has room for improvement. 🟡
-1. The site has watch lists, but no login/code/3rd party to sync. 🟡
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## StreamVaults
 ### Score: 12/18
 1. Has movies, TV, anime, and 1080p, but no subtitles, or adjustable quality. 🟡
@@ -1018,19 +966,6 @@
 1. The site has watch lists, but no login/code/3rd party to sync. 🟡
 1. Site is lacking in terms of content discoverability and sorting. ❌
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Vegeta TV
-### Score: 11/18
-1. Has movies, TV, anime, 1080p, but no adjustable quality or subtitles. 🟡
-1. Auto-switches through all its sources when you make a search initially. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is unique but a bit glitchy and hard to navigate currently. 🟡
-1. Site has favorites, but you can't sync them across devices. 🟡
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
@@ -1626,6 +1561,19 @@
 1. Site does not have a custom player. ❌
 
 ***
+## koddo
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, feels clean and modern. ✔️
+1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## FluxTV
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1663,6 +1611,32 @@
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
+
+***
+## ReelZone
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is alright but has room for improvement. 🟡
+1. The site has watch lists, but no login/code/3rd party to sync. 🟡
+1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Watchott
+## Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is solid + feels modern. ✔️
+1. The site has watch lists + continue watching, and you can login to sync. ✔️
+1. Has good sorting, recs below content, and recs based on what you've watched. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
 
 ***
 ## Flixvo
