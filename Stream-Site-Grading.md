@@ -974,10 +974,10 @@
 # Dedicated-Server
 
 ## Stream
-### Score: 17/18
+### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
+1. Site does have episode auto-next. ✔️
 1. Sites UI feels nice and modern, has nice settings. ✔️
 1. The site has watch history, and you can login to sync across devices. ✔️
 1. Site has recs under content, random button, and decent sorting. ✔️
