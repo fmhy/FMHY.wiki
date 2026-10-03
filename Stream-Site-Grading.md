@@ -892,6 +892,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## M-Zone
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is nice and feels unique. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting + recs under content. ✔️
+1. You can disable ads in settings, but it requires signup. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Screenscape
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
