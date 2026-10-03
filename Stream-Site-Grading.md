@@ -1626,6 +1626,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## ThugTV
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
+1. Some of its servers have auto-switch built in but main doesn't. 🟡
+1. Site does have episode auto-next on some servers but main doesn't. 🟡
+1. Sites UI is nice + feels modern. ✔️
+1. Site has watch lists and you can login to sync them across devices. ✔️
+1. Gives recs under content, but could use better sorting options. 🟡
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## FluxTV
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
