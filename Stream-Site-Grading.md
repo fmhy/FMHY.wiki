@@ -944,6 +944,19 @@
 1. Site has custom player. ✔️
 
 ***
+## ShahFlix
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is is well done and clean. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has good sorting, mood based recs, and recs under content. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## StreamVaults
 ### Score: 12/18
 1. Has movies, TV, anime, and 1080p, but no subtitles, or adjustable quality. 🟡
