@@ -788,19 +788,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## ShahFlix
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next (in settings). ✔️
-1. Sites UI is is well done and clean. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Site has good sorting, mood based recs, and recs under content. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Mapple
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
