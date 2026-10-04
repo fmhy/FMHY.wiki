@@ -437,6 +437,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## moanatv.
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI feels very clean and modern. ✔️
+1. Site has continue watching, watch lists, and history, and you can sync them across devices. ✔️
+1. Has decent sorting, recs under content and recs based on what you've watched. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Nippleflix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -705,19 +718,6 @@
 1. UI is solid, feels clean and unique, has good settings. ✔️
 1. The site has watch lists, login sync, code sync, and Simkl/Trakt support. ✔️
 1. Gives recommendations based on watched, and has decent collections. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## moanatv.
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI feels very clean and modern. ✔️
-1. Site has continue watching, watch lists, and history, and you can sync them across devices. ✔️
-1. Has decent sorting, recs under content and recs based on what you've watched. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
