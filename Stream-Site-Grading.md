@@ -138,6 +138,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Stellar
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Nice UI, lots of user-settings + feels modern. ✔️
+1. It has watch lists and you can login to sync them across devices. ✔️
+1. Has good sorting + recs based on detail pages. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## 67Movies
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -173,19 +186,6 @@
 1. Site has watch lists + favorites, and they can be synced across devices. ✔️
 1. Site has sorting, collections, mood based, and when you login + rate items it'll give you recs based on those. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Stellar
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Nice UI, lots of user-settings + feels modern. ✔️
-1. It has watch lists and you can login to sync them across devices. ✔️
-1. Has good sorting + recs based on detail pages. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
