@@ -99,6 +99,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## ShuttleTV
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern, has good settings. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has good sorting options + recommendations based on what you watch. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## 7Movies
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -120,19 +133,6 @@
 1. Very nice UI, search works well, lots of user settings. ✔️
 1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
 1. Gives recommendations based on what a user watches or lists. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## ShuttleTV
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern, has good settings. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has good sorting options + recommendations based on what you watch. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
