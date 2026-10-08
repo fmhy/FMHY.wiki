@@ -34,19 +34,6 @@
 ***
 # Stream Aggregators
 
-***
-## 
-### Score: /18
-1. * Does it have movies, TV, anime, 1080p, and subtitles? Can the quality be adjusted?
-1. * Does it auto-switch through backup sources when first fails?
-1. * Does it automatically go to a shows next episode, and play it without user input?
-1. * How are the site's UI, player and search? What sort of user settings does it have?
-1. * Does it have watch lists? Can lists be synced with login, a code, or 3rd party integration (Simkl/Trakt/MAL/Anilist/etc)?
-1. * Any discovery tools? Examples: recs based on watched content, collections, random button, sorting, mood based, etc?
-1. * Are redirect ads (like forced new tab/windows) non-existent, slightly irritating, or almost constant?
-1. * How is the sites mobile optimization? Does it look good and work well?
-1. * Does it have a custom player (built from ground up, or highly customized version of another player) or no custom player?
-
 ## Movy
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
