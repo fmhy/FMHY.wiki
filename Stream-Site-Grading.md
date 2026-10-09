@@ -417,7 +417,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. UI feels very clean and modern. ✔️
-1. Site has continue watching, watch lists, and history, and you can sync them across devices. ✔️
+1. Site has continue watching, watch lists, and history, and you can sync them across devices + trakt sync. ✔️
 1. Has decent sorting, recs under content and recs based on what you've watched. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
