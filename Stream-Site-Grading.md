@@ -222,7 +222,7 @@
 1. Auto-switches through all its sources if they fail. ✔️
 1. Site does have episode auto-next. ✔️
 1. Sites UI looks nice and feels modern. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
+1. The site has watch lists + history, login to sync, and trakt sync. ✔️
 1. Has nice collections, random buttom + gives similar recs based on watched content. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
