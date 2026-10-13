@@ -372,7 +372,7 @@
 1. Site does have a custom player. ✔️
 
 ***
-## bCine / ZXCSTREAM
+## Freekz / ZXCSTREAM
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Auto-switches through all its (non-embed player) sources if they fail. ✔️
