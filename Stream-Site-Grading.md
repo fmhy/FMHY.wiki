@@ -1717,19 +1717,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## AmberFlix
-### Score: 12/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is nice and feels modern. ✔️
-1. It has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting + a random movie button, but could maybe use a bit more in terms of content discovery options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## FLNK
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
