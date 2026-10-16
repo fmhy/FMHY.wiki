@@ -335,6 +335,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Cinetaro
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches to backup source if main fails. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI feels clean + looks nice. ✔️
+1. The site has watch lists, login to sync, and Anilist support. ✔️
+1. Has good sorting + gives recommendations based on users watchlists + history and a random button. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## MovieBite
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -409,19 +422,6 @@
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Gives recs based on what you watch, has a random button + decent sorting. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Cinetaro
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches to backup source if main fails. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI feels clean + looks nice. ✔️
-1. The site has watch lists, login to sync, and Anilist support. ✔️
-1. Has good sorting + gives recommendations based on users watchlists + history and a random button. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
