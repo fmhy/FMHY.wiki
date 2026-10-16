@@ -1548,6 +1548,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Heartive
+### Score: 13/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI looks nice and modern. ✔️
+1. Site does have watch lists, and you can sync them via backups.✔️
+1. Site gives recs based on what you watch, and on content. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site works well and looks good on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## Flixvo
 ### Score: 13/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1909,19 +1922,6 @@
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. UI could fit better on mobile. 🟡
-1. Site does not have a custom player. ❌
-
-***
-## Heartive
-### Score: 9/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is purposefully minimal and easy to use. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
 1. Site does not have a custom player. ❌
 
 ***
