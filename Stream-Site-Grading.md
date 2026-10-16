@@ -699,6 +699,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## cineruv
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is very good, feels clean and modern. ✔️
+1. The site has watch lists, but no login/code/3rd party to sync. 🟡
+1. Site gives recs based on watched content and on content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## VaultPlayer
 ### Score: 16/18
 1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
