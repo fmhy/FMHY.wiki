@@ -231,6 +231,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## CineLite
+### Score: 18/18
+1. Has movies tv and anime, subtitles and adjustable quality. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists and Simkl/Trakt sync support. ✔️
+1. Gives recommendations based on what a user watches and on content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Streamo
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -421,19 +434,6 @@
 1. Sites UI is nice and feels modern. ✔️
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Gives recs based on what you watch, has a random button + decent sorting. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## CineLite
-### Score: 18/18
-1. Has movies tv and anime, subtitles and adjustable quality. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists and Simkl/Trakt sync support. ✔️
-1. Gives recommendations based on what a user watches and on content. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
