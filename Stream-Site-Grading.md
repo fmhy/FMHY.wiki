@@ -205,6 +205,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Streamo
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI looks nice and feels modern. ✔️
+1. The site has watch lists + history, login to sync, and trakt sync. ✔️
+1. Has nice collections, random buttom + gives similar recs based on watched content. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## dulo
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -657,19 +670,6 @@
 1. Site has mood based recs, recs based on what you watch, genre filters, franchise collections, platform collections, and similar movies on pages. ✔️
 1. Site has a disable ads button in settings, but it does nothing. ❌
 1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Streamo
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI looks nice and feels modern. ✔️
-1. The site has watch lists + history, login to sync, and trakt sync. ✔️
-1. Has nice collections, random buttom + gives similar recs based on watched content. ✔️
-1. Site has a disable ads button in settings, but it does nothing. ❌
-1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
