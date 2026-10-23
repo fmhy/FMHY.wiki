@@ -684,6 +684,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Nexa
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site gives recs under content, but could use better sorting. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## cineruv
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
