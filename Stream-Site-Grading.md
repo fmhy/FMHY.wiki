@@ -892,19 +892,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## Cinesu
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is good, feels clean and modern. ✔️
-1. Site has continue watching + watch lists, and you can sync them across devices. ✔️
-1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well and looks good on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## frameXTV
 ## Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
