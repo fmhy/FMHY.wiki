@@ -359,6 +359,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## ThugTV
+### Score: 18/18
+1. Has movies tv and anime, subtitles and adjustable quality. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice + feels modern. ✔️
+1. Site has watch lists and you can login to sync them across devices. ✔️
+1. Gives recs under content and has sorting decent options. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Cinema (BZ)
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, subtitles, and adjustable quality. ✔️
@@ -432,19 +445,6 @@
 1. UI is very nice, feels very modern and has lots of features. ✔️
 1. Site has watch lists and you can login to sync them across devices. ✔️
 1. Has a solid AI recommendation bot, collections, and good sorting options. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## ThugTV
-### Score: 18/18
-1. Has movies tv and anime, subtitles and adjustable quality. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is nice + feels modern. ✔️
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Gives recs under content and has sorting decent options. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
