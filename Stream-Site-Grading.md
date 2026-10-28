@@ -437,6 +437,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## MovieBite
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists + history, login to sync them, and Simkl/Trakt. ✔️
+1. Has decent sorting + collections, and mood based recs. ✔️
+1. Disabling ads in settings/navbar removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Freekz / ZXCSTREAM
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -706,19 +719,6 @@
 1. The site has watch lists, but no login/code/3rd party to sync. 🟡
 1. Site gives recs based on watched content and on content. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## MovieBite
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + history, login to sync them, and Simkl/Trakt. ✔️
-1. Has decent sorting + collections, and mood based recs. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
