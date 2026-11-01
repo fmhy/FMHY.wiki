@@ -502,6 +502,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## TaroFlix
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches to backup source if main fails. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI feels clean + looks nice. ✔️
+1. The site has watch lists, login to sync, and Anilist support. ✔️
+1. Has good sorting + gives recommendations based on users watchlists + history and a random button. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## VidPlay
 ### Score: 18/18
 1. Has movies, tv, anime, 1080p, adjustable quality and subtitles. ✔️
@@ -641,19 +654,6 @@
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has recs based on what you watch and random button. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Cinetaro
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches to backup source if main fails. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI feels clean + looks nice. ✔️
-1. The site has watch lists, login to sync, and Anilist support. ✔️
-1. Has good sorting + gives recommendations based on users watchlists + history and a random button. ✔️
-1. Disabling ads in settings removes new tab/window popups, but it forces login. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
