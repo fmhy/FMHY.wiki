@@ -1431,7 +1431,7 @@ Score: 16/18
 1. Site uses a customized version of artplayer.js. ✔️
 
 ***
-## Flixway
+## FlixWay
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. 6+ sources and does auto-switch through (non-embed, first player) sources if one fails. ✔️
