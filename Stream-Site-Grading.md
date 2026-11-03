@@ -1393,19 +1393,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## CineStream
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is nice and modern. ✔️
-1. Has watch lists + history, and you can login to sync them across devices. ✔️
-1.  Has decent sorting but is otherwise lacking content discoverability options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## Youflex
 ### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1419,32 +1406,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## Flixzy
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is solid, feels modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting and AI recommendations. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site uses a customized version of artplayer.js. ✔️
-
-***
-## 321Movies
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting + a random movie button. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Flyflix
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1453,19 +1414,6 @@ Score: 16/18
 1. UI is solid, feels minimal and clean. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Site gives recs based on what others are watching, has collections, and allows rec list sharing. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## CineVibe / VibeMax
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good + feels unique. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. The entire site is a mood-based / taste based recommendation system. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
