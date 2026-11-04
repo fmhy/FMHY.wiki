@@ -393,7 +393,7 @@
 1. UI is good, feels clean and modern. ✔️
 1. The site has watch lists, and you can login to sync them across devices + Simkl/Trakt/MAL/Anilist sync. ✔️
 1. Site has decent sorting and recs on content. ✔️
-1. * Are redirect ads (like forced new tab/windows) non-existent, slightly irritating, or almost constant?
+1. Are redirect ads (like forced new tab/windows) non-existent, slightly irritating, or almost constant?
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
