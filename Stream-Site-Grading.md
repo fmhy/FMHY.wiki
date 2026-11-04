@@ -1718,7 +1718,7 @@ Score: 16/18
 1. Site does not have a custom player. ❌
 
 ***
-## Ev01
+## FluxFusion
 ### Score: 9/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
