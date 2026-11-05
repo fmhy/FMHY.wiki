@@ -1341,6 +1341,19 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
+## AuroraScreen
+### Score: 16/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its custom player sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is good, feels unique and modern. ✔️
+1. The site has watch later + history, and you can export, or login to sync them across devices. ✔️
+1. Has good sorting, collections, search and mood picker. ✔️
+1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site does not work well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## VidBox
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
