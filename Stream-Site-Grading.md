@@ -1077,19 +1077,6 @@ Score: 16/18
 1. Site uses a highly customized version of artplayer.js. ✔️
 
 ***
-## BFLIX
-### Score: 8/18
-1. Has movies, TV, 1080p, adjustable quality, but no anime or subtitles. 🟡
-1. 3+ sources but does not auto-switch if ones fails. ❌
-1. Site does not have episode auto-next. ❌
-1. Site UI is good, feels modern and unique. ✔️
-1. Site has watch lists and you can login to sync them across devices. ✔️
-1. Site has decent sorting but is otherwise lacking in terms of content discoverability. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## FshareTV
 ### Score 8/18
 1. Has movies, 1080p, adjustable quality, and subtitles, but no TV or anime. 🟡
