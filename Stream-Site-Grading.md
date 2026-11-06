@@ -190,6 +190,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## SweetFox
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. Site has continue watching / progress and profile history + watch lists, and you can sync them across devices. ✔️
+1. Has AI for recommendations, mood based recs and good sorting. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Customized hybrid Artplayer + Fast Stream client, and a custom 4K player on some streams. ✔️
+
+***
 ## CineLite
 ### Score: 18/18
 1. Has movies tv and anime, subtitles and adjustable quality. ✔️
@@ -357,19 +370,6 @@
 1. Disabling ads in settings/navbar removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
-
-***
-## SweetFox / 67Movies
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Site has nice UI and feels modern. ✔️
-1. Site has continue watching / progress and profile history + watch lists, and you can sync them across devices. ✔️
-1. Has AI for recommendations, mood based recs and good sorting. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Customized hybrid Artplayer + Fast Stream client, and a custom 4K player on some streams. ✔️
 
 ***
 ## Moonflix
