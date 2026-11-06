@@ -20,7 +20,7 @@
 ⭐ **Star Criteria:**
 
 * Sites in aggregators need to score 18/18 to earn the opportunity to be considered for a star by the community.
-* Dedicated-Server + Multi-Server are less competitive sections, so the score requirement for a star is lower (13 & 17).
+* Dedicated-Server + Multi-Server are less competitive sections, so the score requirement for a star is lower (14 & 17).
 
 ***
 **Table of Contents**
@@ -943,6 +943,19 @@ Score: 16/18
 1. The site has watch lists, and you can login to sync across devices. ✔️
 1. Gives good recs on each page and has decent sorting. ✔️
 1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Q62
+### Score: 14/18
+1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, feels modern and unique. ✔️
+1. The site has watch history, and you can login to sync across devices. ✔️
+1. Site has good content discoverability but needs better sorting. 🟡
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
