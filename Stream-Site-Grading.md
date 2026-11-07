@@ -20,7 +20,7 @@
 ⭐ **Star Criteria:**
 
 * Sites in aggregators need to score 18/18 to earn the opportunity to be considered for a star by the community.
-* Dedicated-Server + Multi-Server are less competitive sections, so the score requirement for a star is lower (15 & 17).
+* Dedicated-Server + Multi-Server are less competitive sections, so the score requirement for a star is lower (14 & 17).
 
 ***
 **Table of Contents**
