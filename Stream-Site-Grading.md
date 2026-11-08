@@ -216,19 +216,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Ghostflix
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists and you can login to sync. ✔️
-1. Has decent sorting + recs under things watched. ✔️
-1. Disabling ads on navbar removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## ArrowTV / Cinezo
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles, also has Spanish / Italian dubs. ✔️
@@ -239,6 +226,19 @@
 1. Site has mood based recs, recs based on what you watch, genre filters, franchise collections, platform collections, and similar movies on pages. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Ghostflix
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists and you can login to sync. ✔️
+1. Has decent sorting + recs under things watched. ✔️
+1. Disabling ads on navbar removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
