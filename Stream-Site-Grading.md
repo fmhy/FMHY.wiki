@@ -645,19 +645,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Flixtrz
-### Score: 17/18
-1. Has movies tv and anime, subtitles and adjustable quality. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels unique and modern. ✔️
-1. Site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting, random button, and picks based on what you watch. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Consumit
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -930,6 +917,19 @@ Score: 16/18
 1. The site has watch history, and you can login to sync across devices. ✔️
 1. Site has good content discoverability but needs better sorting. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Flixtrz
+### Score: 13/18
+1. Has movies tv and anime, subtitles and adjustable quality. ✔️
+1. 3 servers but does not auto-switch if one fails. ❌
+1. Site does not have episode auto-next. ❌
+1. Sites UI is good, feels unique and modern. ✔️
+1. Site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting, random button, and picks based on what you watch. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
