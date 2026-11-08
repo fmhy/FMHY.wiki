@@ -554,6 +554,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## VaultPlayer
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels modern. ✔️
+1. Site has watch lists + continue watching, and you can sync them across devices. ✔️
+1. Has good sorting + recs on content you're currently on. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## VidPlay
 ### Score: 18/18
 1. Has movies, tv, anime, 1080p, adjustable quality and subtitles. ✔️
@@ -667,19 +680,6 @@
 1. The site has watch lists + history, and you can login to sync them across devices. ✔️
 1. Gives recs based on what you watch, has a random button + decent sorting. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## VaultPlayer
-### Score: 16/18
-1. Has movies, TV, 1080p, adjustable quality and subtitles, but no anime. 🟡
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is alright but has room for improvement. 🟡
-1. Site has watch lists + continue watching, and you can sync them across devices. ✔️
-1. Has good sorting + recs on content you're currently on. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
