@@ -723,19 +723,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## MoviePluto
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Gives recs based on what you watch, has nice sorting, and collections. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
 ## Youplex
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
