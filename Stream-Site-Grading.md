@@ -1210,6 +1210,19 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
+## CineWave
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next servers. ✔️
+1. Sites UI is solid, feels modern and fast. ✔️
+1. Site has continue watching and Simkl/Trakt integration to sync. ✔️
+1. Site good sorting and mood based recommendations. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## HydraHD
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1258,19 +1271,6 @@ Score: 16/18
 1. Site has watch lists and history, and you can login to sync them across devices. ✔️
 1. Site has good sorting options, franchise collections, and a AI recommendation bot. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## CineWave
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next servers. ✔️
-1. Sites UI is solid, feels modern and fast. ✔️
-1. Site has continue watching and Simkl/Trakt integration to sync. ✔️
-1. Site good sorting and mood based recommendations. ✔️
-1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
