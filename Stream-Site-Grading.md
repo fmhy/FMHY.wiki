@@ -1444,19 +1444,6 @@ Score: 16/18
 1. Site does not have a custom player. ❌
 
 ***
-## KaitoVault
-### Score: 11/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does not have episode auto-next. ❌
-1. UI is is very good, feels modern and unique. ✔️
-1. Site has watch list + continue watching, and you can login to sync across devices. ✔️
-1. Site has collections and decent sorting, but is otherwise lacking content discoverability. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## CinebyTV
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
