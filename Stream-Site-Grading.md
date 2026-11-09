@@ -1497,27 +1497,14 @@ Score: 16/18
 
 ***
 ## DuaFile
-### Score: 11/18
+### Score: 10/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next on some servers. 🟡
 1. Sites UI is alright but has room for improving.  🟡
 1. The site has watch lists, but no login/code/3rd party to sync. 🟡
 1. Site has good sorting features, but could use a bit more in terms of discovery options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## FlixFusion
-### Score: 11/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Site UI is okay but maybe a bit dated, has room to improve. 🟡
-1. Site does not have watch lists, continue watching or history. ❌
-1. Decent sorting options and recs on content. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Has occasional new tab/window popup, but is usable without adblocker. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
@@ -1623,4 +1610,17 @@ Score: 16/18
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. UI could fit better on mobile. 🟡
+1. Site does not have a custom player. ❌
+
+***
+## FlixFusion
+### Score: 9/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Site UI is okay but maybe a bit dated, has room to improve. 🟡
+1. Site does not have watch lists, continue watching or history. ❌
+1. Decent sorting options and recs on content. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
