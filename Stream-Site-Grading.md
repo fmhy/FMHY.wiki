@@ -632,6 +632,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Nxsha
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Nice UI, search works well,and feels modern. ✔️
+1. The site has watch lists, but no login/code/3rd party to sync. 🟡
+1. Site has recs under content and decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## SvStream
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -771,19 +784,6 @@ Score: 16/18
 1. It has watch lists and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Nxsha
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Nice UI, search works well,and feels modern. ✔️
-1. The site has watch lists, but no login/code/3rd party to sync. 🟡
-1. Site has recs under content and decent sorting. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
