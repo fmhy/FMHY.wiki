@@ -346,6 +346,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## M-Zone
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI is nice and feels unique. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting + recs under content. ✔️
+1. You can disable ads in settings > playback. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Chillflix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -433,19 +446,6 @@
 1. Site has watch lists and you can login to sync them across devices. ✔️
 1. Gives recs under content and has sorting decent options. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## M-Zone
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is nice and feels unique. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has decent sorting + recs under content. ✔️
-1. You can disable ads in settings > playback. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
