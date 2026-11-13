@@ -999,6 +999,19 @@ Score: 16/18
 1. Site does not have a custom player. ❌
 
 ***
+## OnionPlay
+### Score: 11/18
+1. Has movies, TV, 1080p, but no adjustable quality, anime, or subtitles. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does not have episode auto-next. ❌
+1. UI is nice and feels modern. ✔️
+1. Site does not have watch lists, continue watching or history. ❌
+1. Site has decent sorting + discovery options. ✔️
+1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
+1. Site works well, but doesn't look too great on mobile. 🟡
+1. Site does have a custom player. ✔️
+
+***
 ## SoapGo
 ### Score: 11/18
 1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
@@ -1442,19 +1455,6 @@ Score: 16/18
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
-
-***
-## OnionPlay
-### Score: 11/18
-1. Has movies, TV, 1080p, but no adjustable quality, anime, or subtitles. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. UI is nice and feels modern. ✔️
-1. Site does not have watch lists, continue watching or history. ❌
-1. Site has decent sorting + discovery options. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Site works well, but doesn't look too great on mobile. 🟡
-1. Site does have a custom player. ✔️
 
 ***
 ## Pawflix
