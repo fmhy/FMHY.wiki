@@ -1,4 +1,4 @@
-## Not opening this week to give our mods a much needed break. (Sorry for the inconvenience.)
+## Not opening this week to give our mods a break. Sorry for the inconvenience.
 
 ## Current Status: Closed
 
