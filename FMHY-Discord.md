@@ -1,5 +1,3 @@
-## Not opening this week to give our mods a break. Sorry for the inconvenience.
-
 ## Current Status: Closed
 
 **The FMHY Discord is semi-private.** 
