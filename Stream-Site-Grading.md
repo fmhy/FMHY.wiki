@@ -60,19 +60,6 @@
 1. Site has custom player. ✔️
 
 ***
-## PopcornMovies
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Its server has auto-switch built in. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is very good, modern looking with lots to look at. ✔️
-1. Has watch lists, continue watching, and history, and you can login to sync them across devices. ✔️
-1. Has good sorting and collections. ✔️
-1. Disabling ads in settings or footer removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Uses does have custom player. ✔️
-
-***
 ## 7Movies
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -97,6 +84,19 @@
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site has custom player. ✔️
+
+***
+## PopcornMovies
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Its server has auto-switch built in. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is very good, modern looking with lots to look at. ✔️
+1. Has watch lists, continue watching, and history, and you can login to sync them across devices. ✔️
+1. Has good sorting and collections. ✔️
+1. Disabling ads in settings or footer removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Uses does have custom player. ✔️
 
 ***
 ## Atlantic
