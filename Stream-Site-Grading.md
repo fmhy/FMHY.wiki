@@ -1366,6 +1366,19 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
+## Comvie 
+### Score: 15/18
+Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+Auto-switches through all its sources if they fail. ✔️
+Site does have episode auto-next. ✔️
+UI is good, feels clean and modern. ✔️
+The site has watch lists, and you can login to sync them across devices. ✔️
+Has decent sorting + recs on each page. ✔️
+Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+Site works well, but doesn't look too great on mobile. 🟡
+Site does not have a custom player. ❌
+
+***
 ## Heartive
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
