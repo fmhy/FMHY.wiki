@@ -541,6 +541,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Bowd
+### Score: 18/18
+Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+Auto-switches through all its sources if they fail. ✔️
+Site does have episode auto-next. ✔️
+UI is good, feels clean and modern. ✔️
+The site has watch lists, and you can login to sync them across devices. ✔️
+Has decent sorting + recs on each page. ✔️
+Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+Site looks good + works well on mobile. ✔️
+Site does have a custom player. ✔️
+
+***
 ## CinemaOS
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
