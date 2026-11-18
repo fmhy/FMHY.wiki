@@ -1288,6 +1288,19 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
+## FireFlix
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next servers. ✔️
+1. Sites UI is good, feels modern and clean. ✔️
+1. Site has bookmarks + continue watching and sync with SIMKL + Anilist. ✔️
+1. Site gives recs based on watch history, mood based, collections and decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## CineWave
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1363,19 +1376,6 @@ Score: 16/18
 1. Site has good content discoverability but needs better sorting. 🟡
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
-## FireFlix
-### Score: 15/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next servers. ✔️
-1. Sites UI is good, feels modern and clean. ✔️
-1. Site has bookmarks + continue watching, but no login/code/3rd party to sync across devices. 🟡
-1. Site gives recs based on watch history, mood based, collections and decent sorting. ✔️
-1. Sites has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
