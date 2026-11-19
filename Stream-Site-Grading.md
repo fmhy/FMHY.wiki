@@ -606,6 +606,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## driftly
+### Score: 18/18
+Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+Auto-switches through all its sources if they fail. ✔️
+Site does have episode auto-next. ✔️
+UI is good, feels clean and modern. ✔️
+The site has watch lists, and you can sync them by pasting sync key across devices. ✔️
+Site has good sorting and has random button. ✔️
+Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+Site looks good + works well on mobile. ✔️
+Site does have a custom player. ✔️
+
+***
 ## TaroFlix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
