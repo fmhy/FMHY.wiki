@@ -973,19 +973,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## CinemaCity
-### Score: 13/18
-1. Has movies, TV, anime, and subtitles, but no adjustable quality or 1080p. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Site feels is good and feels modern. ✔️
-1. The site has history, and you can login to sync across devices. ✔️
-1. Has good sorting + content discoverability options. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks okay but player doesn't really work well on mobile. ❌
-1. Site does have a custom player. ✔️
-
-***
 ## Flixtrz
 ### Score: 13/18
 1. Has movies tv and anime, subtitles and adjustable quality. ✔️
