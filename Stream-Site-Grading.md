@@ -1327,19 +1327,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## Youflex
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Custom server has auto-switch built in. ✔️
-1. Site does have episode auto-next on some servers. 🟡
-1. UI is fine, but they just took it from another now defunct site. 🟡
-1. The site has watch lists via trakt, and you can login to sync them across devices. ✔️
-1. Has decent sorting and good rec options. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## CandleStream
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1377,6 +1364,19 @@ Score: 16/18
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
+
+***
+## Youflex
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Custom server has auto-switch built in. ✔️
+1. Site does have episode auto-next on some servers. 🟡
+1. UI is fine, but they just took it from another now defunct site. 🟡
+1. The site has watch lists via trakt, and you can login to sync them across devices. ✔️
+1. Has decent sorting and good rec options. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
 
 ***
 ## Heartive
