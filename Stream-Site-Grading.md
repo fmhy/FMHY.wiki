@@ -895,19 +895,6 @@ Score: 16/18
 
 # Dedicated-Server
 
-## Q62
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels modern and unique. ✔️
-1. The site has watch history, and you can login to sync across devices. ✔️
-1. Site has good content discoverability but needs better sorting. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## LE MOVIE
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, and subtitles but no adjustable quality.  🟡
