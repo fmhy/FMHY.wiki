@@ -908,6 +908,19 @@ Score: 16/18
 
 # Dedicated-Server
 
+## Cno.to
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI feels nice and modern, has nice settings. ✔️
+1. The site has watch history, and you can login to sync across devices. ✔️
+1. Site has recs under content, random button, and decent sorting. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## LE MOVIE
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, and subtitles but no adjustable quality.  🟡
@@ -929,19 +942,6 @@ Score: 16/18
 1. Sites UI and player are both good, feel modern. ✔️
 1. The site has watch lists and you can sync them across devices via code. ✔️
 1. Site has some sorting options, collections and trending lists. ✔️
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Cno.to
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI feels nice and modern, has nice settings. ✔️
-1. The site has watch history, and you can login to sync across devices. ✔️
-1. Site has recs under content, random button, and decent sorting. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
