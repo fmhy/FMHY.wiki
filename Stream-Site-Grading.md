@@ -684,6 +684,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Tonitrus
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Custom source has an auto-switch server. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Site has decent sorting, collections and random button. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## HiveX
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
