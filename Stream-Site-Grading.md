@@ -762,6 +762,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## CineBros
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has decent sorting and recs on content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. UI is fine but some pages could fit better on mobile. 🟡
+1. Site does have a custom player. ✔️
+
+***
 ## 3eyedraven 
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
