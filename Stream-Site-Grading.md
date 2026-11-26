@@ -1262,7 +1262,7 @@ Score: 16/18
 
 # Multi-Server
 
-## 1Shows / 1Flex
+## 1Waves
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
 1. Its non-embed server has auto-switch built in. ✔️
