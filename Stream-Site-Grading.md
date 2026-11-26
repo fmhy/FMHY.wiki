@@ -450,6 +450,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## SvStream
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is solid, feels modern and very unique. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has random button + decent sorting, recs below content, and recs based on what you watch. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Moonflix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -745,19 +758,6 @@
 1. The site has watch lists, but no login/code/3rd party to sync. 🟡
 1. Site has recs under content and decent sorting. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## SvStream
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is solid, feels modern and very unique. ✔️
-1. The site has watch lists, and you can login to sync them across devices. ✔️
-1. Has random button + decent sorting, recs below content, and recs based on what you watch. ✔️
-1. Site has occasional new tab/window popup, but is usable without adblocker, can also be disabled in settings w/ account. 🟡
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
