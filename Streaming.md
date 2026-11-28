@@ -62,6 +62,7 @@
 * [Stellar](https://stellar.rip/) - 4K / External Subs / Popup + Redirect Free
 * [Kaizoku](https://kaizoku.site/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/hrjuTa3CaH)
 * [driftly](https://driftly.live/) - 4K / Pop up + Redirect Free
+* [Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs
 * [VaultPlayer](https://vaultplayer.co.uk/) - 1080p / Popup + Redirect Free
 * [VidPlay](https://vidplay.to/) - 1080p / External Subs / Popup + Redirect Free
 * [PFlix](https://pflix.net/) - 1080p / Popup + Redirect Free
@@ -72,7 +73,6 @@
 * [cineruv](https://cineruv.website/) - 1080p / Dual Audio / External Subs / Popup + Redirect Free
 * [CineBros](https://cinebros.net/) - 1080p / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.gg/gS2Q7umyP)
 * [3eyedraven](https://3eyedraven.watch/) - 1080p / Ad-Toggle
-* [Cinemove](https://cinemove.cc/) or [Cinex](https://cinex.lol/) - 1080p / Dual Audio / External Subs
 * [Mapple](https://mapple.fun/) - 4K / External Subs / [Telegram](https://t.me/mapple_tv)
 * [MovieNerds](https://movienerds.site/), [2](https://vidflix.live/), [3](https://movieplex.online/) - 1080p / Dual Audio / Popup + Redirect Free
 * [Smashystream](https://smashystream.xyz/) - 1080p / External Subs / [Telegram](https://telegram.me/+vekZX4KtMPtiYmRl)
