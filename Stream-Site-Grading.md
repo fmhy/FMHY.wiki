@@ -1367,9 +1367,9 @@ Score: 16/18
 
 ***
 ## CandleStream
-### Score: 16/18
+### Score: 15/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
+1. Some of its servers have auto-switch built in. 🟡
 1. Site does have episode auto-next. ✔️
 1. Sites UI is nice, feels modern and unique. ✔️
 1. Site has watch lists + history, you can login to sync them across devices, and has Trakt integration. ✔️
