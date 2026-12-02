@@ -567,6 +567,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Shrooms 
+### Score: 18/18
+Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+Auto-switches through all its sources if they fail. ✔️
+Site does have episode auto-next. ✔️
+Sites UI is good, feels modern and unique. ✔️
+Site has watch lists and continue watching, and you can login to sync them across devices. ✔️
+Site has decent sorting, recommendations and a random button. ✔️
+Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+Site looks good + works well on mobile. ✔️
+Site does have a custom player. ✔️
+
+***
 ## Freekz / ZXCSTREAM
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
