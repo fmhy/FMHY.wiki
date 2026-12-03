@@ -289,7 +289,7 @@
 1. UI is solid, feels modern and unique. ✔️
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Gives recs based on what you watch, recs below content, and has good sorting. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
