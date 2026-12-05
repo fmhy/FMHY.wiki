@@ -1483,6 +1483,19 @@ Score: 16/18
 1. Site does not have a custom player. ❌
 
 ***
+## Heartive
+### Score: 14/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI looks nice and modern. ✔️
+1. Site does have watch lists, and you can sync them via backups.✔️
+1. Site gives recs based on what you watch, and on content. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## VylaTube
 ### Score: 14/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1545,19 +1558,6 @@ Score: 16/18
 1. Has decent sorting and good rec options. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
-## Heartive
-### Score: 14/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI looks nice and modern. ✔️
-1. Site does have watch lists, and you can sync them via backups.✔️
-1. Site gives recs based on what you watch, and on content. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site works well and looks good on mobile. ✔️
 1. Site does not have a custom player. ❌
 
 ***
