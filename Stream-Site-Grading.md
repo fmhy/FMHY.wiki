@@ -1020,7 +1020,7 @@ Score: 16/18
 1. UI is good, feels clean and modern. ✔️
 1. The site has watch lists and continue watching, but and trakt sync. ✔️
 1. Has decent sorting + recs on each page. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
