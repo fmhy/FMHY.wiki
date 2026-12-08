@@ -996,19 +996,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## All About Movies
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through its sources if they fail. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI is nice and feels modern. ✔️
-1. Site has watch lists + continue watching, and you can login to sync them across devices. ✔️
-1. Gives recs under content but could use better sorting options. 🟡
-1. Site has occasional new tab/window popup, but is usable without adblocker. 🟡
-1. Player UI works fine but some pages could fit better on mobile. 🟡
-1. Site does have a custom player. ✔️
-
-***
 
 # Dedicated-Server
 
