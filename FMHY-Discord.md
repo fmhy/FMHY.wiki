@@ -1,6 +1,6 @@
 ## Current Status: Open
 
-## https://discord.gg/wBJEBXfH
+## https://discord.gg/dRX95sdq
 
 **The FMHY Discord is semi-private.** 
 
