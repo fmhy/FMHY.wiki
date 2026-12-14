@@ -1504,7 +1504,7 @@ Score: 16/18
 1. Sites UI looks nice and modern. ✔️
 1. Site does have watch lists, and you can sync them via backups.✔️
 1. Site gives recs based on what you watch, and on content. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site works well and looks good on mobile. ✔️
 1. Site does not have a custom player. ❌
 
