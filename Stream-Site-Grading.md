@@ -788,6 +788,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Movi47
+### Score: 18/18
+Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+Auto-switches through all its sources if they fail. ✔️
+Has next episode button but requires user input.  🟡
+UI is solid, feels clean and modern. ✔️
+The site has watch lists and history, and you can login to sync them across devices. ✔️
+Site has good sorting and collection pages. ✔️
+Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+Site looks good + works well on mobile. ✔️
+Site does have a custom player. ✔️
+
+***
 ## HiveX
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
