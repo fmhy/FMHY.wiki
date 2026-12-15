@@ -866,6 +866,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Cyneva
+### Score: 17/18
+Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+Auto-switches through all its sources if they fail. ✔️
+Site does have episode auto-next. ✔️
+Sites UI is nice and feels modern. ✔️
+Site has watch lists and continue watching, but no login/code/3rd party to sync. 🟡
+Has good sorting and recs as well as random button. ✔️
+Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+Site looks good + works well on mobile. ✔️
+Site does have a custom player. ✔️
+
+***
 ## Mapple
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
