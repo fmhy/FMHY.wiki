@@ -1444,19 +1444,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## TonkaCine 
-### Score: 16/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Does not auto-switch if one fails. ❌
-1. Site does have episode auto-next. ✔️
-1. Sites UI is good, feels modern and unique. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Gives recs based on what you watch + has nice collections. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## AuroraScreen
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
