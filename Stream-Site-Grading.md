@@ -853,6 +853,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Donkey
+### Score: 17/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Has next episode button but requires user input. 🟡
+1. UI is very good, feels clean and modern. ✔️
+1. The site has watch lists, and you can login to sync them across devices. ✔️
+1. Has decent sorting + recs on each page. ✔️
+1. Disabling ads with button in top header removes new tab/window popups. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Mapple
 ### Score: 16/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
