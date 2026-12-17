@@ -840,19 +840,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Movi47
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Has next episode button but requires user input.  🟡
-1. UI is solid, feels clean and modern. ✔️
-1. The site has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has good sorting and collection pages. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Cyneva
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -991,6 +978,19 @@ Score: 16/18
 1. Has a nice UI, feels well done + modern. ✔️
 1. It has watch lists and you can login to sync them across devices. ✔️
 1. Has decent sorting but is otherwise lacking content discoverability options. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## Movi47
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Has next episode button but requires user input.  🟡
+1. UI is solid, feels clean and modern. ✔️
+1. The site has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has good sorting and collection pages. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
