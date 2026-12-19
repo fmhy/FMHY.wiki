@@ -1064,19 +1064,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## LE MOVIE
-### Score: 17/18
-1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists and continue watching, but and trakt sync. ✔️
-1. Has decent sorting + recs on each page. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## Bikiniflix 
 ### Score: 17/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1125,6 +1112,19 @@ Score: 16/18
 1. The site has watch lists, and you can sync them with a sync code across devices. ✔️
 1. Has good sorting + recs on content. ✔️
 1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
+## LE MOVIE
+### Score: 15/18
+1. Has movies, TV, anime, 1080p, and subtitles, but no adjustable quality. 🟡
+1. They remove broken links, main player can't fail, so no server switching needed. ✔️
+1. Site does have episode auto-next. ✔️
+1. UI is good, feels clean and modern. ✔️
+1. The site has watch lists and continue watching, but and trakt sync. ✔️
+1. Has decent sorting + recs on each page. ✔️
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
