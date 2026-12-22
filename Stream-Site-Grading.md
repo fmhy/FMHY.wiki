@@ -502,19 +502,6 @@
 1. Site does have a custom player. ✔️
 
 ***
-## Tonitrus
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Custom source has an auto-switch server. ✔️
-1. Site does have episode auto-next. ✔️
-1. UI is good, feels clean and modern. ✔️
-1. The site has watch lists, and you can login to sync them across devices + trakt sync. ✔️
-1. Site has decent sorting, collections and random button. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## SvStream
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1194,19 +1181,6 @@ Score: 16/18
 1. Site does have a custom player. ✔️
 
 ***
-## Abibli
-### Score: 12/18
-1. Has movies, TV, 1080p, but no anime, adjustable quality, or subtitles. 🟡
-1. They remove broken links, main player can't fail, so no server switching needed. ✔️
-1. Site does not have episode auto-next. ❌
-1. Sites UI feels nice and minimal. ✔️
-1. The site has watch lists, but no login/code/3rd party to sync. 🟡
-1. Site is lacking in terms of content discoverability and sorting. ❌
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
 ## RidoMovies
 ### Score: 12/18
 1. Has movies, TV, and subtitles, but no anime, 1080p or adjustable quality. 🟡
@@ -1626,19 +1600,6 @@ Score: 16/18
 1. Site does not have a custom player. ❌
 
 ***
-## Flixvo
-### Score: 13/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is good, feels modern and unique. ✔️
-1. The site has watch lists + history, and you can login to sync them across devices. ✔️
-1. Site has good sorting + collections, but could use a bit more in terms of discovery options. 🟡
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does not have a custom player. ❌
-
-***
 ## Bingeflix
 ### Score: 12/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -1792,19 +1753,6 @@ Score: 16/18
 1. Has good sorting and custom collections. ✔️
 1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
 1. Site itself works okay on mobile but player could be adjusted to fit better. 🟡
-1. Site does not have a custom player. ❌
-
-***
-## Moviepire
-### Score: 9/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Some of its servers have auto-switch built in. 🟡
-1. Site does have episode auto-next on some servers. 🟡
-1. Sites UI is alright but has room for improvement. 🟡
-1. The site has watch lists, but no login/code/3rd party to sync. 🟡
-1. Site has good recs but needs better sorting. 🟡
-1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
-1. Site looks good + works well on mobile. ✔️
 1. Site does not have a custom player. ❌
 
 ***
