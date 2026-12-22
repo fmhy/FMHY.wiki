@@ -398,6 +398,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Moonflix
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Site has nice UI and feels modern. ✔️
+1. Site has watch lists, and you can sync them across devices. ✔️
+1. Site gives similar recs on each page, has a AI rec bot, and franchise collections. ✔️
+1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
+1. Site works well and looks good on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## Reeflix
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -460,19 +473,6 @@
 1. Gives recs under content and has sorting decent options. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Moonflix
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Site has nice UI and feels modern. ✔️
-1. Site has watch lists, and you can sync them across devices. ✔️
-1. Site gives similar recs on each page, has a AI rec bot, and franchise collections. ✔️
-1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site works well and looks good on mobile. ✔️
 1. Site does have a custom player. ✔️
 
 ***
