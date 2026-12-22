@@ -1756,6 +1756,19 @@ Score: 16/18
 1. Site does not have a custom player. ❌
 
 ***
+## Phland
+### Score: 9/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Some of its servers have auto-switch built in. 🟡
+1. Site does have episode auto-next on some servers. 🟡
+1. Sites UI is alright but has room for improvement. 🟡
+1. The site has watch lists, but no login/code/3rd party to sync. 🟡
+1. Site has good recs but needs better sorting. 🟡
+1. Site has constant new tab/window popups, difficult/impossible to use without adblocker. ❌
+1. Site looks good + works well on mobile. ✔️
+1. Site does not have a custom player. ❌
+
+***
 ## Ev01
 ### Score: 9/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
