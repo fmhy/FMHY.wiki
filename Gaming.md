@@ -328,7 +328,6 @@
 * 🌐 **[ROM Sites Wiki](https://emulation.gametechwiki.com/index.php/ROM_%26_ISO_Sites)** - List of ROM Download Sites
 * 🌐 **[r/ROMs Mega](https://r-roms.github.io/)** - ROMs
 * ⭐ **[Axekin](https://www.axekin.com/)** - ROMs / [RSS](https://www.axekin.com/rss.xml) / [API](https://www.axekin.com/api-docs) / [Database](https://db.axekin.com/) / [Status](https://status.axekin.com/status/axekin) / [Wiki](https://wiki.axekin.com/) / [Fluxer](https://fluxer.axekin.com/register?registration_url=ed071cd6-8663-4e0b-9e88-44cde672e9e6) / [Discord](https://discord.gg/CUpf57y5Vg)
-* ⭐ **[Vimm's Lair](https://vimm.net/)** - ROMs / [Discord](https://discord.com/invite/XReX2ZGNcV)
 * ⭐ **[No-Intro Archive](https://rentry.co/FMHYB64#no-intro)** - ROMs / Unofficial
 * ⭐ **[ROM Heaven](https://romheaven.com/)** - ROMs
 * ⭐ **[LoLROMs](https://rentry.co/FMHYB64#lolroms)** - ROMs
