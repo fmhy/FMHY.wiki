@@ -372,6 +372,19 @@
 1. Site does have a custom player. ✔️
 
 ***
+## Daoban
+### Score: 18/18
+1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
+1. Auto-switches through all its sources if they fail. ✔️
+1. Site does have episode auto-next. ✔️
+1. Sites UI feels clean + looks nice. ✔️
+1. Site has watch lists and history, and you can login to sync them across devices. ✔️
+1. Site has decent sorting and recommendations on each page as well as a random button. ✔️
+1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
+1. Site looks good + works well on mobile. ✔️
+1. Site does have a custom player. ✔️
+
+***
 ## RIVO
 ### Score: 18/18
 1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
@@ -550,19 +563,6 @@
 1. The site has watch lists, and you can login to sync them across devices. ✔️
 1. Has random button + decent sorting, recs below content, and recs based on what you watch. ✔️
 1. Disabling ads in settings removes new tab/window popups, can be used without an adblocker. ✔️
-1. Site looks good + works well on mobile. ✔️
-1. Site does have a custom player. ✔️
-
-***
-## Daoban
-### Score: 18/18
-1. Has movies, TV, anime, 1080p, adjustable quality, and subtitles. ✔️
-1. Auto-switches through all its sources if they fail. ✔️
-1. Site does have episode auto-next. ✔️
-1. Sites UI feels clean + looks nice. ✔️
-1. Site has watch lists and history, and you can login to sync them across devices. ✔️
-1. Site has decent sorting and recommendations on each page as well as a random button. ✔️
-1. Site is free from new tab/window popup ads, can be used without an adblocker. ✔️
 1. Site looks good + works well on mobile. ✔️
 1. Site does have a custom player. ✔️
 
